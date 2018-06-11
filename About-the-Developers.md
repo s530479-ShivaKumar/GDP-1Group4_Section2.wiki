@@ -11,3 +11,8 @@ Strengths and Interests: Object-Oriented Programming, Relational Databases, Web 
 GitHub user name : PuvvadaNaveen<br/>
 Link to GitHub: https://github.com/PuvvadaNaveen<br/>
 Strengths and Interests: SQl, Web application development, python coding.
+
+# Akhil Ravipati
+GitHub username : S530485<br/>
+Link to GitHub: https://github.com/S530485<br/>
+Strengths and Interests: java, android, javascript, web applications, Internet of Things, UI.
