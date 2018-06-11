@@ -9,5 +9,5 @@ Strengths and Interests: Object-Oriented Programming, Relational Databases, Web 
 
 # Naveen Kumar Puvvada
 GitHub user name : s530483-PuvvadaNaveen<br/>
-Link to GitHub: https://github.com/PuvvadaNaveen
+Link to GitHub: https://github.com/PuvvadaNaveen<br/>
 Strengths and Interests: SQl, Web application development, python coding.
