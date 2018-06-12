@@ -23,6 +23,6 @@ Link to GitHub:https://github.com/s530665<br/>
 Strengths and Interests: Developing web applications with javascript,Node js and my interests are Web application development,Cloud technology,IOT.
 
 # Naga Sai Meghana Mayaluri
-GitHub User name:s530475</br>
+GitHub User name:s530475<br/>
 Link to github:https://github.com/s530475<br/>
 Strengths and Interests: Web application development,front end-UI.
