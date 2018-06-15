@@ -3,4 +3,4 @@ The project is about storing each individual’s body measurements. Currently, t
 
 The performer has to give their medical restrictions on the costumes that they are going to wear for the play. Every individual in the organization is able to access personal information of performers. The performers might feel insecure about their personal information. 
 
-There is no particular way to view the projects that are due for a selected month. This data collected should be able to communicate effectively.
+There is no particular way to view the projects that are due for a selected month. The present method lack communication regarding the data collected among the employees of the organization.
