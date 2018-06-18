@@ -1,1 +1,2 @@
-Created project charter
+# Problem Summary
+At present the client is using spreadsheets and google forms.Here they don't have a method for storing individual's body measurements.It lacks admin access as there is no proper security on the information collected.Currently it has no specific column for gathering medical restrictions of the performers on the costumes.They have no particular filter to view projects that are due for a selected month.The other problem is it has no specific way to communicate information among the employees of the organization.
