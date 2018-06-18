@@ -9,3 +9,5 @@ Link for Functional Requirement List: [Functional Requirement List](https://gith
 Link for Project Charter: [Project Charter](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Project-Charter)
 
 Link for Use Cases: [Use Cases](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Use-Cases)
+
+Link for Proposed Prototypes: [Proposed Prototypes](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Proposed-Prototypes)
