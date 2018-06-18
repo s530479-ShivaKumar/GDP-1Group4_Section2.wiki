@@ -1,1 +1,1 @@
-list of prototypes
+This will help our mentor to know what prototypes we are expecting to do in this project at the end of semester.
