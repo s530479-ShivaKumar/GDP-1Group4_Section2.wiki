@@ -1,2 +1,2 @@
 # Use Case Diagram
-Link for Use Case/ User story: [Use case](https://www.lucidchart.com/documents/edit/05a3034c-bbe7-4def-bf1f-9a4ffd942279/0)
+Link for Use Case/ User story: [Use case](https://www.lucidchart.com/invitations/accept/42293b47-0c83-4131-8573-ede1502068af)
