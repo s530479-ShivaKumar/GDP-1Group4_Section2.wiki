@@ -1,4 +1,4 @@
-Functional Requirements List
+### Functional Requirements List
 * The system SHALL have a proper communication between the designer and employees for procuring the required materials.
 * The system SHALL accept the login credentials of employees.
 * The system SHALL accept the login credentials of Admin.
@@ -7,11 +7,24 @@ Functional Requirements List
 * The system SHALL provide the costume requirements with measures of a performer on selecting the performer.
 * The system SHALL provide an option to edit the requirements and measurements by an admin. 
 
+***
+** Added after client meeting on 06/20/2018**
+* The system SHALL provide the list of performers with costume requirements for a particular show.
+* The system SHALL provide a form to be sent to the performers to collect their basic information.
+* The system SHALL provide a form or page to store the measurements of a performer by an employee.
+* The system SHALL provide or pop up only the particular measurements like only upper body or lower body of the performer that is required for the show.
+* The system SHALL provide a form or page to maintain the costumes rented to the outsiders.
+* The system SHALL provide a page for maintaining the list of costumes rented to the outsiders with rented and return dates.
+* The system SHALL NOT be accessed by any outsiders.<br/><br/><br/>
+
 
 * The system SHOULD provide a weekly or monthly report of costumes designed.
 * The system SHOULD provide a list of performers on a particular show.
+* The system SHOULD assign employees to the costumes required to work on them. <br/><br/><br/>
 
 
 * The system MAY provide animation when the user is logging.
 * The system MAY provide steps(tour)of how to use the system.
-* 
+* The system MAY have a database of costumes present in the workshop.
+* The system MAY have a digital blueprint of the stock room.
+* The system MAY have an option to find the performer by searching his name.
