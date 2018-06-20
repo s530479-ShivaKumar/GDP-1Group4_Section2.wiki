@@ -13,3 +13,5 @@ Link for Use Cases: [Use Cases](https://github.com/s530479-ShivaKumar/GDP-1Group
 Link for Proposed Prototypes: [Proposed Prototypes](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Proposed-Prototypes)
 
 Link for Client Meeting Minutes: [Client Meeting Minutes](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Client-Meeting-Minutes)
+
+Link for Client Meeting Notes:[Client Meeting Notes](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Cilent-Meeting-Notes)
