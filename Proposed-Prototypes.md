@@ -25,3 +25,11 @@ We designed sample prototypes and attached the following pics below:
 ![whatsapp image 2018-06-21 at 11 27 17 am 2](https://user-images.githubusercontent.com/31738370/41733068-699db4ce-7548-11e8-85fc-ea36c4395523.jpeg)  
 
 
+### 4. Find Performer by name  
+
+![whatsapp image 2018-06-21 at 11 27 16 am 3](https://user-images.githubusercontent.com/31738866/41733365-42aaeb9c-7549-11e8-955c-2c3d3a18fa26.jpeg)  
+
+### 5. Find Performer by play title  
+
+![whatsapp image 2018-06-21 at 11 27 16 am 4](https://user-images.githubusercontent.com/31738866/41733404-5f49ca20-7549-11e8-825b-f961c5dc94fe.jpeg)  
+
