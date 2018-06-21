@@ -37,3 +37,9 @@ We designed sample prototypes and attached the following pics below:
 ### 6. Find Performer by Date  
 
 ![whatsapp image 2018-06-21 at 11 27 17 am 5](https://user-images.githubusercontent.com/31711306/41733432-6fb8b6fa-7549-11e8-98c2-68b73c65dc3c.jpeg)  
+
+
+### 7. Costume Rental page
+
+![whatsapp image 2018-06-21 at 11 29 51 am](https://user-images.githubusercontent.com/31742996/41733885-eee63d34-754a-11e8-9372-00e1d57763a0.jpeg)
+ 
