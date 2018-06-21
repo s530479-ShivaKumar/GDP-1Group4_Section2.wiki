@@ -42,4 +42,12 @@ We designed sample prototypes and attached the following pics below:
 ### 7. Costume Rental page
 
 ![whatsapp image 2018-06-21 at 11 29 51 am](https://user-images.githubusercontent.com/31742996/41733885-eee63d34-754a-11e8-9372-00e1d57763a0.jpeg)
+
+
+### Workflow of paper based prototype
+
+![whatsapp image 2018-06-21 at 12 51 49 pm](https://user-images.githubusercontent.com/31742996/41736467-37f8276a-7552-11e8-886e-7dd87b80ebf7.jpeg)
+
+
+
  
