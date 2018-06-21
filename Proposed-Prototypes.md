@@ -1,5 +1,5 @@
-We designed a sample prototypes using moqups. Attached the following pics below:
-
+We designed sample prototypes and attached the following pics below:
+# Moqup Prototypes
 # 1.Home page
 ![1](https://user-images.githubusercontent.com/31742996/41672406-764e2de4-747f-11e8-8afd-1f74911a9dfe.PNG)
 # 2.Login page
@@ -10,4 +10,18 @@ We designed a sample prototypes using moqups. Attached the following pics below:
 ![4](https://user-images.githubusercontent.com/31742996/41672460-930a841e-747f-11e8-890a-e8916d3448d2.PNG)
 # 5.This page helps to edit measurement of the selected perfomer.
 ![5](https://user-images.githubusercontent.com/31742996/41672476-a0f1f1ca-747f-11e8-98cc-3fd5fbf7d367.PNG)
+
+# Paper-based prototype  
+### 1. Sign up and home page  
+
+![whatsapp image 2018-06-21 at 11 27 17 am](https://user-images.githubusercontent.com/31738370/41732955-18b54590-7548-11e8-95e5-261154f548c6.jpeg)  
+
+### 2. Body Measurements of a performer  
+
+![whatsapp image 2018-06-21 at 11 27 17 am 1](https://user-images.githubusercontent.com/31738370/41733039-5126ea78-7548-11e8-8aa6-1c50dc1ecabf.jpeg)  
+
+### 3. Assign Employee sheet  
+
+![whatsapp image 2018-06-21 at 11 27 17 am 2](https://user-images.githubusercontent.com/31738370/41733068-699db4ce-7548-11e8-85fc-ea36c4395523.jpeg)  
+
 
