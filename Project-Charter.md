@@ -1,6 +1,6 @@
-# Project Title:Costume design management
-# Project Start Date:06/11/2018
-# project End Date:11/30/2018
+### Project Title:Costume design management
+### Project Start Date:06/11/2018
+### project End Date:11/30/2018
 # Problem Summary
 At present, the client is using spreadsheets and google forms. Here they don't have a method for storing individual's body measurements. It lacks admin access as there is no proper security on the information collected. Currently, it has no specific column for gathering medical restrictions of the performers on the costumes. They have no particular filter to view projects that are due for a selected month. The other problem is it has no specific way to communicate information with the employees of the organization.
 
