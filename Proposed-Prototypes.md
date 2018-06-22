@@ -1,8 +1,8 @@
-### Proposed list of prototypes for the project are
+### Proposed list of prototypes for the project are:
 
-#### Moqups
-#### Paper based prototypes
-#### Wordpress
+Moqups
+Paper based prototypes
+Wordpress
 
 We designed sample prototypes and attached the following pics below:
 # Moqup Prototypes
