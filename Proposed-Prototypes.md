@@ -8,17 +8,17 @@ Paper based prototypes
 
 Wordpress
 
-We designed sample prototypes and attached the following pics below:
+## We designed sample prototypes and attached the following pics below:
 # Moqup Prototypes
-# 1.Homepage
+### 1.Homepage
 ![1](https://user-images.githubusercontent.com/31742996/41672406-764e2de4-747f-11e8-8afd-1f74911a9dfe.PNG)
-# 2.Login page
+### 2.Login page
 ![2](https://user-images.githubusercontent.com/31742996/41672425-8070703e-747f-11e8-9e24-d180539a4b3f.PNG)
-# 3.After admin has login successfully to the website we will navigate to assigning performers to employees page.
+### 3.After admin has login successfully to the website we will navigate to assigning performers to employees page.
 ![3](https://user-images.githubusercontent.com/31742996/41672439-8a5517a8-747f-11e8-9c9d-4fb45e2e6e5d.PNG)
-# 4.This page enables us to select a particular performer.
+### 4.This page enables us to select a particular performer.
 ![4](https://user-images.githubusercontent.com/31742996/41672460-930a841e-747f-11e8-890a-e8916d3448d2.PNG)
-# 5.This page helps to edit measurement of the selected performer.
+### 5.This page helps to edit measurement of the selected performer.
 ![5](https://user-images.githubusercontent.com/31742996/41672476-a0f1f1ca-747f-11e8-98cc-3fd5fbf7d367.PNG)
 
 # Paper-based prototype  
