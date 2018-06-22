@@ -17,8 +17,13 @@
 * Manage workflow  
 * Gathering required material  
 * Maintain System  
-* Maintain rental scheduling
+* Maintain rental scheduling  
 
-Link for Use Case/ User story: [Use case](https://www.lucidchart.com/invitations/accept/42293b47-0c83-4131-8573-ede1502068af)
+**Use Case Diagram :**  
+  
+![final iteration](https://user-images.githubusercontent.com/31738866/41787269-7267d088-760d-11e8-9909-b8453ec83fdb.PNG)  
 
-Use Case Diagram : ![second iteration](https://user-images.githubusercontent.com/31738866/41673699-4e5521c2-7483-11e8-941a-57f711cffd20.PNG)
+**Link for Use Case/ User story:** [Use case](https://www.lucidchart.com/invitations/accept/42293b47-0c83-4131-8573-ede1502068af)  
+
+
+
