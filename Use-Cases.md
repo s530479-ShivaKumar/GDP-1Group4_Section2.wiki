@@ -1,5 +1,11 @@
-# Use Case Diagram
+# Use Case Diagrams
 
+**Organization use case:**  
+  
+![usecase](https://user-images.githubusercontent.com/31738866/41804743-5783de48-7661-11e8-8870-3538f14f2188.PNG)  
+  
+**User Story:**  
+  
 **Title:** Designing costumes for performers to appropriate plays.  
 **Primary Actor:** Owner  
 **Story:** The main key actors in the organization are designers, owner, and lab students. Owner will monitor the complete process going on in the organization. She monitors the measurements taken by the designer for a performer, assigns gathering required material to lab students and also monitors rental scheduling.  
