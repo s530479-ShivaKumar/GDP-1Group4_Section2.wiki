@@ -17,4 +17,6 @@ Link for Client Meeting Minutes: [Client Meeting Minutes](https://github.com/s53
 
 Link for Client Meeting Notes:[Client Meeting Notes](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Cilent-Meeting-Notes)
 
-Link for Questions to Client: [Questions to Client ](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Questions-to-client)
+Link for Questions to Client: [Questions to Client ](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Questions-to-client)  
+
+Link for Non-Functional Requirement List: [Non-Functional Requirement List ] (https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Non-Functional_Requirement_List)
