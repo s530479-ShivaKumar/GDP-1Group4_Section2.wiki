@@ -2,19 +2,23 @@
   
 **Login User Story Part 1:**  
   
-**Goal:** Organization login to system to access play and performer details.  
+**Goal:** Organization login to system to access Designer pull list (play and performer details).  
+**Primary Actor:** Designer  
+**Scope:** Stephi's office  
+**Level:** Primary function  
+**Story:** Designer will login to the system to get a view of what projects are going on for this month and who are the performers and their details for the play.  
+  
+**Use case:**  
+  
+![login part 1](https://user-images.githubusercontent.com/31738866/41926302-8ba68f06-7934-11e8-9220-2859e9c3482b.PNG)  
+  
+**Login User Story Part 2:**  
+  
+**Goal:** Organization login to system to view and take performer measurements.  
 **Primary Actor:** Designer, manager,lab students  
 **Scope:** Stephi's office  
 **Level:** Primary function  
-**Story:** Every member(Designer, manager, lab students) in organization will login to the system to get a view of what projects are going on for this month and who are the performers and their details for the play.  
-   
-**Login User Story Part 2:**  
-  
-**Goal:** Organization login to system to view and edit performer measurements.  
-**Primary Actor:** Designer, manager  
-**Scope:** Stephi's office  
-**Level:** Primary function  
-**Story:** Every member(Designer, manager, lab students) in organization will login to the system to get a view of what projects are going on for this month and who are the performers and their details for the play. Only the designer and manager have access to take and edit a performers measurements.  
+**Story:** Every member(Designer, manager, lab students) in organization will login to the system to get a view of what projects are going on for this month and who are the performers and their details for the play. Designer, manager and lab students have access to view and take a performers measurements in a play.  
   
 **Organization User Story:** 
     
@@ -42,7 +46,7 @@
   
 ![usecase](https://user-images.githubusercontent.com/31738866/41804743-5783de48-7661-11e8-8870-3538f14f2188.PNG)  
   
-**Link for editing use case (Lucid Chart):** [Use case](https://www.lucidchart.com/documents/edit/ebe78017-483b-4e59-a4e6-93b720668033/0)
+**Link for editing use case (Lucid Chart):** [Use case](https://www.lucidchart.com/invitations/accept/e4e96f3f-fafa-4df1-8a4f-9577c4d4af1d)
     
 **Use Case Diagram :**    
   
