@@ -1,8 +1,8 @@
 # Use Case Diagrams  
   
-**Login User Story Part 1:**  
+**Login User Story:**  
   
-**Goal:** Organization login to the system to access Designer pull list (play and performer details).  
+**Goal:** Designer login to the system to access Designer pull list (play and performer details).  
 **Primary Actor:** Designer  
 **Scope:** Stephi's office  
 **Level:** Primary function  
@@ -12,7 +12,7 @@
   
 ![login part 1](https://user-images.githubusercontent.com/31738866/41926302-8ba68f06-7934-11e8-9220-2859e9c3482b.PNG)  
   
-**Login User Story Part 2:**  
+**Performer Measurements User Story:**  
   
 **Goal:** Organization login to the system to view and take performer measurements.  
 **Primary Actor:** Designer, manager, lab students  
@@ -25,9 +25,9 @@
 ![login part 2 2](https://user-images.githubusercontent.com/31711306/41945886-1bf342f8-7975-11e8-9a00-50f9b4ccb69a.PNG)
 
   
-**Login User Story Part 3:**  
+**Take Measurements User Story:**  
   
-**Goal:** Organization login to the system to edit measurement details of performers.  
+**Goal:** Designer login to the system to edit measurement details of performers.  
 **Primary Actor:** Designer  
 **Scope:** Stephi's office  
 **Level:** Primary function  
@@ -36,6 +36,18 @@
 **Use case:**  
 ![use case 3](https://user-images.githubusercontent.com/31738370/41951779-25f7a0d8-7992-11e8-8f75-019754b05971.PNG)  
   
+**Assign Employee User Story:**  
+  
+**Goal:** Designer login to system to assign employee.
+**Primary Actor:** Designer
+**Scope:** Stephi's office
+**Level:** Primary function
+**Story:** Designer assigns an employee for designing a clothing item of a performer in a play through this tab and checks the progress of the clothing item.
+  
+**Use case:**
+![assign employee](https://user-images.githubusercontent.com/31738866/41986027-91ab31e2-79fa-11e8-8a3e-76f1c6b88f7b.PNG)
+  
+
 **Organization User Story:** 
     
 **Title:** organization website workflow.  
