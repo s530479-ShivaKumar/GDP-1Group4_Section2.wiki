@@ -3,14 +3,16 @@
 ### Security concerns
 The system's administrator SHALL only be able to change the access permissions.   
 The system SHALL resist unintended usage.  
-The system SHALL restrict the unauthorized or illegitimate user.  
+The system SHALL restrict the unauthorized or illegitimate user.    
+Passwords SHALL not be view-able at any time.   
 Each unsuccessful attempt to access the system SHALL be recorded.  
 The employees SHALL be forced to change their passwords within password expiration duration.
 
 ### Availability Concerns
 The system SHALL NOT be accessed by the outsiders.  
 The system SHALL maintain personnel to revise or enhance.  
-The system SHALL protect sensitive data.  
+The system SHALL protect sensitive data.   
+Employees SHALL not be able to change sensitive data.   
 The system SHALL allow only authorized personnel to access the sensitive data.  
 The system SHALL be able to accommodate increased workloads.   
  
