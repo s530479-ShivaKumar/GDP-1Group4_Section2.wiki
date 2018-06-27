@@ -20,6 +20,14 @@
 **Level:** Primary function  
 **Story:** Every member(Designer, manager, lab students) in organization will login to the system to get a view of what projects are going on for this month and who are the performers and their details for the play. Designer, manager and lab students have access to view and take a performers measurements in a play.  
   
+**Login User Story Part 3:**  
+  
+**Goal:** Organization login to system to edit measurement details of performers.  
+**Primary Actor:** Designer  
+**Scope:** Stephi's office  
+**Level:** Primary function  
+**Story:** Designer only has the admin access to modify the measurements of a performer.
+  
 **Organization User Story:** 
     
 **Title:** organization website workflow.  
