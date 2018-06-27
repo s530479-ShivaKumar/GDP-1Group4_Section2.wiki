@@ -2,11 +2,11 @@
   
 **Login User Story Part 1:**  
   
-**Goal:** Organization login to system to access Designer pull list (play and performer details).  
+**Goal:** Organization login to the system to access Designer pull list (play and performer details).  
 **Primary Actor:** Designer  
 **Scope:** Stephi's office  
 **Level:** Primary function  
-**Story:** Designer will login to the system to get a view of what projects are going on for this month and who are the performers and their details for the play.  
+**Story:** Designer will log in to the system to get a view of what projects are going on for this month and who are the performers and their details for the play.  
   
 **Use case:**  
   
@@ -14,15 +14,20 @@
   
 **Login User Story Part 2:**  
   
-**Goal:** Organization login to system to view and take performer measurements.  
-**Primary Actor:** Designer, manager,lab students  
+**Goal:** Organization login to the system to view and take performer measurements.  
+**Primary Actor:** Designer, manager, lab students  
 **Scope:** Stephi's office  
 **Level:** Primary function  
-**Story:** Every member(Designer, manager, lab students) in organization will login to the system to get a view of what projects are going on for this month and who are the performers and their details for the play. Designer, manager and lab students have access to view and take a performers measurements in a play.  
+**Story:** Every member(Designer, manager, lab students) in an organization will log in to the system to get a view of what projects are going on for this month and who are the performers and their details for the play. Designer, manager, and lab students have access to view and take a performer's measurements in a play.  
+
+**Use Case:**  
+
+![login part 2 2](https://user-images.githubusercontent.com/31711306/41945886-1bf342f8-7975-11e8-9a00-50f9b4ccb69a.PNG)
+
   
 **Login User Story Part 3:**  
   
-**Goal:** Organization login to system to edit measurement details of performers.  
+**Goal:** Organization login to the system to edit measurement details of performers.  
 **Primary Actor:** Designer  
 **Scope:** Stephi's office  
 **Level:** Primary function  
@@ -34,7 +39,7 @@
 **Primary Actor:** Designer, manager  
 **Scope:** Stephi's office  
 **Level:** Primary function  
-**Story:** The main key actors in the organization are designers, manager, and lab students. In this every member have access to the website through a login portal and then every one have access to the design pull list information which consists of play title and performer details. Manager and designer have access to add and edit the measurements of performers. Every member in organization has access to shop pull list.  
+**Story:** The main key actors in the organization are designers, manager, and lab students. In this, every member has access to the website through a login portal and then everyone has access to the design pull list information which consists of play title and performer details. Manager and designer have access to add and edit the measurements of performers. Every member in the organization has access to shop pull list.  
   
 **Actors:**  
   
@@ -56,7 +61,7 @@
   
 **Link for editing use case (Lucid Chart):** [Use case](https://www.lucidchart.com/invitations/accept/e4e96f3f-fafa-4df1-8a4f-9577c4d4af1d)
     
-**Use Case Diagram :**    
+**Use Case Diagram:**    
   
 ![final iteration](https://user-images.githubusercontent.com/31738866/41787269-7267d088-760d-11e8-9909-b8453ec83fdb.PNG)  
   
