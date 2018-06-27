@@ -38,14 +38,25 @@
   
 **Assign Employee User Story:**  
   
-**Goal:** Designer login to system to assign employee.
-**Primary Actor:** Designer
-**Scope:** Stephi's office
-**Level:** Primary function
-**Story:** Designer assigns an employee for designing a clothing item of a performer in a play through this tab and checks the progress of the clothing item.
+**Goal:** Designer login to system to assign employee.  
+**Primary Actor:** Designer  
+**Scope:** Stephi's office  
+**Level:** Primary function  
+**Story:** Designer assigns an employee for designing a clothing item of a performer in a play through this tab and checks the progress of the clothing item.  
   
-**Use case:**
-![assign employee](https://user-images.githubusercontent.com/31738866/41986027-91ab31e2-79fa-11e8-8a3e-76f1c6b88f7b.PNG)
+**Use case:**  
+![assign employee](https://user-images.githubusercontent.com/31738866/41986027-91ab31e2-79fa-11e8-8a3e-76f1c6b88f7b.PNG)  
+  
+**Shop pull list use case:**  
+  
+**Goal:** Organization login to the system to access shop pull list.  
+**Primary Actor:** Designer, manager, lab students  
+**Scope:** Stephi's office  
+**Level:** Primary function  
+**Story:** Every member in organization has access to shop pull list information which consists of partial designer pull list information without edit access and also particular clothing measurements of a character for play.  
+
+**Use case:**  
+![shop pull list](https://user-images.githubusercontent.com/31738866/41986532-0c997890-79fc-11e8-95c6-906ac969b6b6.PNG)
   
 
 **Organization User Story:** 
