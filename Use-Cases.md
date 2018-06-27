@@ -33,6 +33,9 @@
 **Level:** Primary function  
 **Story:** Designer only has the admin access to modify the measurements of a performer.
   
+**Use case:**  
+![use case 3](https://user-images.githubusercontent.com/31738370/41951779-25f7a0d8-7992-11e8-8f75-019754b05971.PNG)  
+  
 **Organization User Story:** 
     
 **Title:** organization website workflow.  
