@@ -21,4 +21,4 @@ Link for Questions to Client: [Questions to Client ](https://github.com/s530479-
 
 Link for Non-Functional Requirement List: [Non-Functional Requirement List ](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Non-Functional_Requirement_List)
 
-Link for Data manangement plan: [Data Management Plan](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Data-Management-Plan): 
+Link for Data manangement plan: [Data Management Plan](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Data-Management-Plan) 
