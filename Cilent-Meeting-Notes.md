@@ -15,4 +15,5 @@ In the second meeting with the client, we discussed about
 * Client wants the due date for the items to be delivered before the play.
 * In the rental forms, a notes column is required.
 * A printing option in the rental form.
-* Date to be noted, when the initial requirements are taken.
+* Date to be noted, when the initial requirements are taken.  
+* Client wants a popup notification to remember delivery of a product
