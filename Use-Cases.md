@@ -2,6 +2,18 @@
   
 **Login User Story:**  
   
+**Goal:** Organization signup and enter to the main website through login portal.  
+**Primary Actor:** Organization member(Designer, Manager, lab students)  
+**Scope:** Stephi's office  
+**Level:** Primary function  
+**Story:** Every organization member must first signup to the website so that they can login to costume designer website.  
+  
+**Use case:**  
+![final sign up](https://user-images.githubusercontent.com/31738866/42067447-ded95306-7b0b-11e8-8531-4f629318763c.PNG)  
+  
+
+**Designer pull list User Story:**  
+  
 **Goal:** Designer login to the system to access Designer pull list (play and performer details).  
 **Primary Actor:** Designer  
 **Scope:** Stephi's office  
@@ -10,7 +22,7 @@
   
 **Use case:**  
   
-![login part 1](https://user-images.githubusercontent.com/31738866/41926302-8ba68f06-7934-11e8-9220-2859e9c3482b.PNG)  
+![final designer pull list](https://user-images.githubusercontent.com/31738866/42067459-fbe265d2-7b0b-11e8-9c77-5c45a5e54172.PNG)  
   
 **Performer Measurements User Story:**  
   
@@ -22,8 +34,7 @@
 
 **Use Case:**  
 
-![login part 2 2](https://user-images.githubusercontent.com/31711306/41945886-1bf342f8-7975-11e8-9a00-50f9b4ccb69a.PNG)
-
+![final add measurements](https://user-images.githubusercontent.com/31738866/42067538-485294dc-7b0c-11e8-964b-008ce2cd64c4.PNG)  
   
 **Take Measurements User Story:**  
   
@@ -34,7 +45,7 @@
 **Story:** Designer only has the admin access to modify the measurements of a performer.
   
 **Use case:**  
-![use case 3](https://user-images.githubusercontent.com/31738370/41951779-25f7a0d8-7992-11e8-8f75-019754b05971.PNG)  
+![final edit measurements](https://user-images.githubusercontent.com/31738866/42067568-5ffe231c-7b0c-11e8-88ff-9e778750ab01.PNG)  
   
 **Assign Employee User Story:**  
   
@@ -45,7 +56,7 @@
 **Story:** Designer assigns an employee for designing a clothing item of a performer in a play through this tab and checks the progress of the clothing item.  
   
 **Use case:**  
-![assign employee](https://user-images.githubusercontent.com/31738866/41986027-91ab31e2-79fa-11e8-8a3e-76f1c6b88f7b.PNG)  
+![final employee assign](https://user-images.githubusercontent.com/31738866/42067581-72574d4a-7b0c-11e8-8508-3895eb6ebf4b.PNG)  
   
 **Shop pull list use case:**  
   
@@ -56,9 +67,8 @@
 **Story:** Every member in organization has access to shop pull list information which consists of partial designer pull list information without edit access and also particular clothing measurements of a character for play.  
 
 **Use case:**  
-![shop pull list](https://user-images.githubusercontent.com/31738866/41986532-0c997890-79fc-11e8-95c6-906ac969b6b6.PNG)
+![final shop pull list](https://user-images.githubusercontent.com/31738866/42067601-9222debe-7b0c-11e8-9a58-2be4c647ad6d.PNG)  
   
-
 **Organization User Story:** 
     
 **Title:** organization website workflow.  
@@ -83,7 +93,7 @@
   
 **Organization use case:**  
   
-![usecase](https://user-images.githubusercontent.com/31738866/41804743-5783de48-7661-11e8-8870-3538f14f2188.PNG)  
+![final oraganization](https://user-images.githubusercontent.com/31738866/42067798-d650be34-7b0d-11e8-8d59-77115ad988dc.PNG)  
   
 **Link for editing use case (Lucid Chart):** [Use case](https://www.lucidchart.com/invitations/accept/e4e96f3f-fafa-4df1-8a4f-9577c4d4af1d)
     
