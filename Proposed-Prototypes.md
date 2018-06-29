@@ -5,7 +5,7 @@
 * Wordpress  
   
 ## Functional prototype
-* Designing an email system to generate forms through our website.  
+* Designing an email system to send basic information collection form.  
 * Designing a modal view of measurement window in performers information tab.  
   
 ## We designed sample prototypes and attached the following pics below:  
@@ -58,6 +58,17 @@
 ### Workflow of paper based prototype
 
 ![whatsapp image 2018-06-21 at 12 51 49 pm](https://user-images.githubusercontent.com/31742996/41736467-37f8276a-7552-11e8-886e-7dd87b80ebf7.jpeg)
+
+## Functional prototype: Designing an email system to send basic information collection form. 
+###  1. Mail received
+![whatsapp image 2018-06-29 at 5 58 21 pm](https://user-images.githubusercontent.com/31738370/42118262-7c7a0ed2-7bc7-11e8-80b0-fd01c3f93706.jpeg)  
+### 2. Click to open form
+![whatsapp image 2018-06-29 at 5 58 21 pm 1](https://user-images.githubusercontent.com/31738370/42118322-d37ec290-7bc7-11e8-9fbf-176b6aca4b56.jpeg)
+  
+### 3. Fill the form and submit
+![whatsapp image 2018-06-29 at 5 58 21 pm 2](https://user-images.githubusercontent.com/31738370/42118339-eb0a675c-7bc7-11e8-871f-9983053f6198.jpeg)
+
+ 
 
 
 
