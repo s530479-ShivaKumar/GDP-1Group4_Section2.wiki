@@ -61,7 +61,12 @@
 ## Performer Details    
 ![whatsapp image 2018-06-27 at 11 58 50 am](https://user-images.githubusercontent.com/31738370/41988517-fe2050f8-7a01-11e8-9744-7db5aed02dce.jpeg)  
 ## Employee and Performer measurement details
-![whatsapp image 2018-06-27 at 11 58 45 am](https://user-images.githubusercontent.com/31738370/41988502-f2897c4c-7a01-11e8-989d-71667e0a7b2a.jpeg)
-## ER diagram
-![blank diagram - page 1](https://user-images.githubusercontent.com/31742996/42049291-25acc77c-7acb-11e8-8794-9126fa609a14.png)
+![whatsapp image 2018-06-27 at 11 58 45 am](https://user-images.githubusercontent.com/31738370/41988502-f2897c4c-7a01-11e8-989d-71667e0a7b2a.jpeg)  
+## ER diagram  
+![blank diagram - page 1](https://user-images.githubusercontent.com/31742996/42049291-25acc77c-7acb-11e8-8794-9126fa609a14.png)  
+## Summary:  
+The main part of this data base management plan is to store the performer measurement details and to arrange them in an systematic way so that it would be easy for both the designer and the lab students to figure out what are the measurements required for designing a costume for a performer and what is the exact color and shape the costume must be made with performers comfort. For this we are going to store all his body measurements as mentioned above and we would like to store his medical allergies list so that there would be no-concern in the future with the costume designed.  
+We would like to store the play details list and shop pull list so that the lab students will be well aware of the up coming plays and make sure that all the costumes are designed and are check-listed in the list.  
+  
+Coming to the ER diagram the main key entities are performer and designer. we have further divided our entities for storing the values appropriately as costume, student organizers, play, measurements and designer pull list.  
 
