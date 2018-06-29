@@ -20,7 +20,8 @@ The system SHALL perform required functions under stated conditions.
 ### Performance concerns
 The system SHALL maintain quick processing time for the requests.  
 The system SHALL have a quick application loading time.  
-The system SHALL have a quick response time to the queries.  
+The system SHALL have a quick response time to the queries.   
+The system SHALL retain data from data base. 
 The system SHALL design to accommodate more workloads.  
 The system SHALL be designed as technical personnel support.       
 Each individual actor SHOULD maintain a separate data table.  
@@ -28,6 +29,8 @@ The measurement reports SHOULD generate in an accurate time.
 
 ### Usability concerns
 The system SHALL be usable by designers after a certain period of training.  
-The system SHALL be able to manage and monitor actions.
+The system SHALL be able to manage and monitor actions.  
+The system SHOULD maintain obvious time-zone. 
+The system SHOULD be able to interface with any HTML. 
 
 
