@@ -1,14 +1,15 @@
-## Proposed list of prototypes for the project are:
-
-Moqups
-
-
-Paper based prototypes
-
-
-Wordpress
-
-## We designed sample prototypes and attached the following pics below:
+## Proposed list of prototypes for the project are:  
+  
+* Moqups  
+* Paper based prototypes  
+* Wordpress  
+  
+## Functional prototype
+* Designing an email system to generate forms through our website.  
+* Designing a modal view of measurement window in performers information tab.  
+  
+## We designed sample prototypes and attached the following pics below:  
+  
 # Moqup Prototypes
 ### 1.Homepage
 ![1](https://user-images.githubusercontent.com/31742996/41672406-764e2de4-747f-11e8-8afd-1f74911a9dfe.PNG)
