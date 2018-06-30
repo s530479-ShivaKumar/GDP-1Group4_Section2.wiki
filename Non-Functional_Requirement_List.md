@@ -18,9 +18,10 @@ The measurement reports SHALL generate in an accurate time.
 
 ### Usability concerns
 The application should be easy to use by all users.  
+All the members in the organization will use the application without any problem. 
 
 ### Accuracy concerns
-Data given by the performers SHALL be checked.
+Data given by the performers SHALL be checked.  
 The administrator should check for any errors in the measurements taken.  
 
 ### Backup and Recovery concerns
