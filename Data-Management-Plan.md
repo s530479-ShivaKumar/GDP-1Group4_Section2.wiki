@@ -62,6 +62,14 @@
 ![whatsapp image 2018-06-27 at 11 58 50 am](https://user-images.githubusercontent.com/31738370/41988517-fe2050f8-7a01-11e8-9744-7db5aed02dce.jpeg)  
 ## Employee and Performer measurement details
 ![whatsapp image 2018-06-27 at 11 58 45 am](https://user-images.githubusercontent.com/31738370/41988502-f2897c4c-7a01-11e8-989d-71667e0a7b2a.jpeg)  
+  
+## Mapping of functional requirements to data storage  
+1. By storing the employee signup information we are going to provide the access level permissions and provide login access to website.  
+2. By storing the performer details we are going to display all the performer information in our homepage which can be accessed by everyone in the organization.  
+3. We are also storing the performers measurement information which is the key for designing a costume and it is displayed in our home page.  
+4. By storing the designer pull list we can know what plays are going on and what are the items required for the play and we use this data for shop pull list and create a check list for required items for a play.  
+5. We are also storing the rental form information filled to get a clear view of what items are sent to outsider.  
+  
 ## ER diagram  
 ![blank diagram - page 1](https://user-images.githubusercontent.com/31742996/42049291-25acc77c-7acb-11e8-8794-9126fa609a14.png)  
 ## Summary:  
