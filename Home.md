@@ -1,12 +1,12 @@
 # Welcome to the GDP-1Group04_Section02 wiki!  
   
-Link for Problem Statement: [Problem Statement](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Problem-Statement)  
-  
 ## Project Information:  
   
 Link for Project Charter: [Project Charter](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Project-Charter)  
   
 Link for About the Developers: [About the Developers](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/About-the-Developers)  
+  
+Link for Problem Statement: [Problem Statement](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Problem-Statement)  
   
 ## Design:  
     
@@ -26,9 +26,7 @@ Link for Client Meeting Minutes: [Client Meeting Minutes](https://github.com/s53
   
 Link for Client Meeting Notes:[Client Meeting Notes](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Cilent-Meeting-Notes)  
   
+Link for Questions to Client: [Questions to Client ](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Questions-to-client)   
+  
 ## Development:  
   
-Link for Questions to Client: [Questions to Client ](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Questions-to-client)   
-
-
-
