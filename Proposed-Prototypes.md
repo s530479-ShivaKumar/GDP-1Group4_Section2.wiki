@@ -67,8 +67,12 @@
   
 ### 3. Fill the form and submit
 ![whatsapp image 2018-06-29 at 5 58 21 pm 2](https://user-images.githubusercontent.com/31738370/42118339-eb0a675c-7bc7-11e8-871f-9983053f6198.jpeg)
+### 4. Home Page
+![screenshot 137](https://user-images.githubusercontent.com/31713727/42183889-14d31ae6-7e09-11e8-9e6e-ca5e6e1316d6.png)
 
- 
+### 5. Measurements checklist in Home Page
+![screenshot 138](https://user-images.githubusercontent.com/31713727/42184031-9635e7c6-7e09-11e8-96b9-137330affe6d.png)
+
 
 
 
