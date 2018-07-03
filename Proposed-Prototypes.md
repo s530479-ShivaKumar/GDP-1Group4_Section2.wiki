@@ -73,6 +73,13 @@
 ### 5. Measurements checklist in Home Page
 ![screenshot 138](https://user-images.githubusercontent.com/31713727/42184031-9635e7c6-7e09-11e8-96b9-137330affe6d.png)
 
+### 6. Assigning employee checklist in Home Page
+![screenshot 139](https://user-images.githubusercontent.com/31713727/42235656-1267d656-7ebe-11e8-9ec0-5ef7dfaa4f6d.png)
+
+### 7. Assigned employee
+![screenshot 140](https://user-images.githubusercontent.com/31713727/42235772-6ad66294-7ebe-11e8-82f5-1dbad8e41f5f.png)
+
+
 
 
 
