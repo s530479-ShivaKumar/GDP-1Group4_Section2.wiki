@@ -71,7 +71,8 @@
 5. We are also storing the rental form information filled to get a clear view of what items are sent to outsider.  
   
 ## ER diagram  
-![blank diagram - page 1](https://user-images.githubusercontent.com/31742996/42049291-25acc77c-7acb-11e8-8794-9126fa609a14.png)  
+![blank diagram - page 1 1](https://user-images.githubusercontent.com/31742996/42232493-3154cf7e-7eb4-11e8-8d7d-cffa7938f0f0.png)
+
 ## Summary:  
 The main part of this data base management plan is to store the performer measurement details and to arrange them in an systematic way so that it would be easy for both the designer and the lab students to figure out what are the measurements required for designing a costume for a performer and what is the exact color and shape the costume must be made with performers comfort. For this we are going to store all his body measurements as mentioned above and we would like to store his medical allergies list so that there would be no-concern in the future with the costume designed.  
 We would like to store the play details list and shop pull list so that the lab students will be well aware of the up coming plays and make sure that all the costumes are designed and are check-listed in the list.  
