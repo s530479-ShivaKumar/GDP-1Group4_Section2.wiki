@@ -1,5 +1,5 @@
 ### Functional Requirements List
-1. The system SHALL accept the login credentials created by organization members to register(use case 1)
+1. The system SHALL accept the login credentials created by organization members to register([use case 1](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Use-Cases/#1))
 1. The system SHALL accept the login credentials of employees(use case 2).
 2. The system SHALL accept the login credentials of the designer(use case 2).
 3. The system SHALL authenticate the login credentials(use case 2).
