@@ -1,6 +1,6 @@
 # Use Case Diagrams  
   
-**1. Signup User Story:**  
+**1. Signup use case:**  
   
 **Goal:** Organization create there login credentials for signing up to the system.  
 **Primary Actor:** Organization member(Designer, Manager, lab students)  
@@ -13,7 +13,7 @@
   
 ![final signup](https://user-images.githubusercontent.com/31738866/42254830-4421083e-7f0e-11e8-8ddd-517b1aadac25.PNG)    
   
-**2. Login User Story:**  
+**2. Login use case:**  
   
 **Goal:** Organization members enter their login credentials to enter into the main page of website.  
 **Primary Actor:** Organization member(Designer, Manager, lab students)  
@@ -26,7 +26,7 @@
   
 ![final login](https://user-images.githubusercontent.com/31738866/42254808-2951cb9c-7f0e-11e8-88b3-273044ce6b91.PNG)    
    
-**3. Designer pull list User Story:**  
+**3. Designer pull list use case:**  
   
 **Goal:** Designer login to the system to access Designer pull list (play and performer details).  
 **Primary Actor:** Designer  
@@ -39,7 +39,7 @@
   
 ![final designer pull list](https://user-images.githubusercontent.com/31738866/42254839-5cd18fde-7f0e-11e8-8d3c-0e8d82b572ef.PNG)     
   
-**3. Performer Measurements User Story:**  
+**3. Performer Measurements use case:**  
   
 **Goal:** Organization login to the system to view and take performer measurements.  
 **Primary Actor:** Designer, manager, lab students  
@@ -53,7 +53,7 @@
 
 ![final add measurements](https://user-images.githubusercontent.com/31738866/42254856-7327ee5e-7f0e-11e8-9a97-286903746cd5.PNG)    
   
-**4. Edit Measurements User Story:**  
+**4. Edit Measurements use case:**  
   
 **Goal:** Designer login to the system to edit measurement details of performers.  
 **Primary Actor:** Designer  
@@ -66,7 +66,7 @@
   
 ![final edit measurements](https://user-images.githubusercontent.com/31738866/42067568-5ffe231c-7b0c-11e8-88ff-9e778750ab01.PNG)  
   
-**5. Basic information form User Story:**  
+**5. Basic information form use case:**  
   
 **Goal:** Designer login to the system to send basic information form to performers.  
 **Primary Actor:** Designer  
@@ -80,7 +80,7 @@
   
 ![final basic information form](https://user-images.githubusercontent.com/31738866/42255136-dd208ef0-7f0f-11e8-9884-752d669701a7.PNG)  
   
-**6. Create show User Story:**  
+**6. Create show use case:**  
   
 **Goal:** Designer login to system to create shows.  
 **Primary Actor:** Designer  
@@ -93,15 +93,17 @@
   
 ![final show](https://user-images.githubusercontent.com/31738866/42255904-c826e040-7f13-11e8-9336-ee7fadf16b02.PNG)    
   
-**7. Assign Employee User Story:**  
+**7. Assign Employee use case:**  
   
 **Goal:** Designer login to system to assign employee.  
 **Primary Actor:** Designer  
 **Scope:** Stephi's office  
 **Level:** Primary function  
-**Story:** Designer assigns an employee for designing a clothing item of a performer in a play through this tab and checks the progress of the clothing item.  
+**Story:**  
+* Designer assigns an employee for designing a clothing item of a performer in a play through this tab and checks the progress of the clothing item.  
   
 **Use case:**  
+  
 ![final employee assign](https://user-images.githubusercontent.com/31738866/42067581-72574d4a-7b0c-11e8-8508-3895eb6ebf4b.PNG)  
   
 **8. Shop pull list use case:**  
@@ -110,20 +112,40 @@
 **Primary Actor:** Designer, manager, lab students  
 **Scope:** Stephi's office  
 **Level:** Primary function  
-**Story:** Every member in organization has access to shop pull list information which consists of partial designer pull list information without edit access and also particular clothing measurements of a character for play.  
-
+**Story:**  
+* Every member in organization has access to shop pull list information which consists of partial designer pull list information without edit access and also particular clothing measurements of a character for play.  
+* They also can decide the due date of item to be delivered before the play.  
+  
 **Use case:**  
   
-![final shop pull list](https://user-images.githubusercontent.com/31738866/42067601-9222debe-7b0c-11e8-9a58-2be4c647ad6d.PNG)  
+![final shop pull list](https://user-images.githubusercontent.com/31738866/42256855-349e7314-7f19-11e8-8d1b-6e0e625732ec.PNG)  
   
-**9. Rental use case:**  
+**9. Find option use case:**  
+  
+**Goal:** Organization login to the system to access shop pull list.  
+**Primary Actor:** Designer, manager, lab students  
+**Scope:** Stephi's office  
+**Level:** Primary function  
+**Story:**  
+* Every member in organization can select the date view option for getting information on who are performing play on that day.  
+* Every member in organization can select a particular show to know who are performer in that play.  
+* Every member in organization can select a performer to get his complete details like what plays he performed and in performing.    
+  
+**Use case:**  
+  
+![final find](https://user-images.githubusercontent.com/31738866/42257674-3437a64e-7f1d-11e8-82d1-160422f300c3.PNG)  
+  
+**10. Rental use case:**  
   
 **Goal:** Organization login to the system to access Rental information.  
 **Primary Actor:** Designer, manager  
 **Scope:** Stephi's office  
 **Level:** Primary function  
-**Story:** Designer and manager have access to rental information tab where they can fill in the rental form which consists of the rented costume details, their date of rented and date of return. We also have an list in for the organization to view what items are rented and we also have an print option for the rented form to give the detailed list to rental persons.  
-
+**Story:**  
+* Designer and manager have access to rental information tab where they can fill in the rental form which consists of the rented costume details, their date of rented and date of return.  
+* They also have an list in for the organization to view what items are rented.  
+* They also have an print option for the rented form to give the detailed list to rental persons.  
+  
 **Use case:**  
   
 ![rental final](https://user-images.githubusercontent.com/31738866/42194298-d3601d0e-7e38-11e8-953d-b7181ef0213d.PNG)  
