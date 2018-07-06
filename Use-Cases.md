@@ -1,6 +1,6 @@
 # Use Case Diagrams  
   
-**1. Signup use case:**  
+**1. <a id = "1"></a>Signup use case:**  
   
 **Goal:** Organization create there login credentials for signing up to the system.  
 **Primary Actor:** Organization member(Designer, Manager, lab students)  
@@ -13,7 +13,7 @@
   
 ![final signup](https://user-images.githubusercontent.com/31738866/42254830-4421083e-7f0e-11e8-8ddd-517b1aadac25.PNG)    
   
-**2. Login use case:**  
+**2.<a id = "2"></a> Login use case:**  
   
 **Goal:** Organization members enter their login credentials to enter into the main page of website.  
 **Primary Actor:** Organization member(Designer, Manager, lab students)  
@@ -26,7 +26,7 @@
   
 ![final login](https://user-images.githubusercontent.com/31738866/42254808-2951cb9c-7f0e-11e8-88b3-273044ce6b91.PNG)    
    
-**3. Designer pull list use case:**  
+**3.<a id = "3"></a> Designer pull list use case:**  
   
 **Goal:** Designer login to the system to access Designer pull list (play and performer details).  
 **Primary Actor:** Designer  
@@ -39,7 +39,7 @@
   
 ![final designer pull list](https://user-images.githubusercontent.com/31738866/42254839-5cd18fde-7f0e-11e8-8d3c-0e8d82b572ef.PNG)     
   
-**4. Performer Measurements use case:**  
+**4.<a id = "4"></a> Performer Measurements use case:**  
   
 **Goal:** Organization login to the system to view and take performer measurements.  
 **Primary Actor:** Designer, manager, lab students  
@@ -53,7 +53,7 @@
 
 ![final add measurements](https://user-images.githubusercontent.com/31738866/42254856-7327ee5e-7f0e-11e8-9a97-286903746cd5.PNG)    
   
-**5. Edit Measurements use case:**  
+**5.<a id = "5"></a> Edit Measurements use case:**  
   
 **Goal:** Designer login to the system to edit measurement details of performers.  
 **Primary Actor:** Designer  
@@ -66,7 +66,7 @@
   
 ![final edit measurements](https://user-images.githubusercontent.com/31738866/42067568-5ffe231c-7b0c-11e8-88ff-9e778750ab01.PNG)  
   
-**6. Basic information form use case:**  
+**6.<a id = "6"></a> Basic information form use case:**  
   
 **Goal:** Designer login to the system to send basic information form to performers.  
 **Primary Actor:** Designer  
@@ -80,7 +80,7 @@
   
 ![final basic information form](https://user-images.githubusercontent.com/31738866/42255136-dd208ef0-7f0f-11e8-9884-752d669701a7.PNG)  
   
-**7. Create show use case:**  
+**7.<a id = "7"></a> Create show use case:**  
   
 **Goal:** Designer login to system to create shows.  
 **Primary Actor:** Designer  
@@ -93,7 +93,7 @@
   
 ![final show](https://user-images.githubusercontent.com/31738866/42255904-c826e040-7f13-11e8-9336-ee7fadf16b02.PNG)    
   
-**8. Assign Employee use case:**  
+**8.<a id = "8"></a> Assign Employee use case:**  
   
 **Goal:** Designer login to system to assign employee.  
 **Primary Actor:** Designer  
@@ -106,7 +106,7 @@
   
 ![final employee assign](https://user-images.githubusercontent.com/31738866/42067581-72574d4a-7b0c-11e8-8508-3895eb6ebf4b.PNG)  
   
-**9. Shop pull list use case:**  
+**9.<a id = "9"></a> Shop pull list use case:**  
   
 **Goal:** Organization login to the system to access shop pull list.  
 **Primary Actor:** Designer, manager, lab students  
@@ -120,7 +120,7 @@
   
 ![final shop pull list](https://user-images.githubusercontent.com/31738866/42256855-349e7314-7f19-11e8-8d1b-6e0e625732ec.PNG)  
   
-**10. Find option use case:**  
+**10.<a id = "10"></a> Find option use case:**  
   
 **Goal:** Organization login to the system to access shop pull list.  
 **Primary Actor:** Designer, manager, lab students  
@@ -135,7 +135,7 @@
   
 ![final find](https://user-images.githubusercontent.com/31738866/42257674-3437a64e-7f1d-11e8-82d1-160422f300c3.PNG)  
   
-**11. Rental use case:**  
+**11.<a id = "11"></a> Rental use case:**  
   
 **Goal:** Organization login to the system to access Rental information.  
 **Primary Actor:** Designer, manager  
