@@ -59,9 +59,10 @@
 
 
 ## Performer Details    
-![whatsapp image 2018-06-27 at 11 58 50 am](https://user-images.githubusercontent.com/31738370/41988517-fe2050f8-7a01-11e8-9744-7db5aed02dce.jpeg)  
-## Employee and Performer measurement details
-![whatsapp image 2018-06-27 at 11 58 45 am](https://user-images.githubusercontent.com/31738370/41988502-f2897c4c-7a01-11e8-989d-71667e0a7b2a.jpeg)  
+![performer details](https://user-images.githubusercontent.com/31738866/42363908-f7adc278-80be-11e8-95f4-e9da3b0fc356.PNG)  
+  
+## Employee details
+![emp details](https://user-images.githubusercontent.com/31738866/42363888-df2560c6-80be-11e8-8e66-57a619a53d68.PNG)  
   
 ## Mapping of functional requirements to data storage  
 1. By storing the employee signup information we are going to provide the access level permissions and provide login access to website.  
