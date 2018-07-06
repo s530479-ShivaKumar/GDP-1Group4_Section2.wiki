@@ -7,7 +7,7 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Every organization member must first signup to the website so that they can login to costume designer website.  
+* Every organization member must first signup to the website so that they can login to costume designer website (FR 1).  
   
 **Use case:**  
   
@@ -20,7 +20,7 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Every organization member enter their login credentials to have a view of costume designing home page.  
+* Every organization member enter their login credentials to have a view of costume designing home page (FR 2,3,4).  
   
 **Use case:**  
   
@@ -33,118 +33,118 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Designer will log in to the system to get a view of what projects are going on and who are the performers and their details for the play.  
+* Designer will log in to the system to get a view of what projects are going on and who are the performers and their details for the play (FR 5,12).  
   
 **Use case:**  
   
 ![final designer pull list](https://user-images.githubusercontent.com/31738866/42254839-5cd18fde-7f0e-11e8-8d3c-0e8d82b572ef.PNG)     
   
-**3. Performer Measurements use case:**  
+**4. Performer Measurements use case:**  
   
 **Goal:** Organization login to the system to view and take performer measurements.  
 **Primary Actor:** Designer, manager, lab students  
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Designer, manager, and lab students have access to view and take a performer's measurements.  
-* They also have a column to store the date of measurements taken.  
+* Designer, manager, and lab students have access to view and take a performer's measurements (FR 9).  
+* They also have a column to store the date of measurements taken (FR 10).  
 
 **Use Case:**  
 
 ![final add measurements](https://user-images.githubusercontent.com/31738866/42254856-7327ee5e-7f0e-11e8-9a97-286903746cd5.PNG)    
   
-**4. Edit Measurements use case:**  
+**5. Edit Measurements use case:**  
   
 **Goal:** Designer login to the system to edit measurement details of performers.  
 **Primary Actor:** Designer  
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Designer only has the admin access to modify the measurements of a performer.  
+* Designer only has the admin access to modify the measurements of a performer (FR 13).  
   
 **Use case:**  
   
 ![final edit measurements](https://user-images.githubusercontent.com/31738866/42067568-5ffe231c-7b0c-11e8-88ff-9e778750ab01.PNG)  
   
-**5. Basic information form use case:**  
+**6. Basic information form use case:**  
   
 **Goal:** Designer login to the system to send basic information form to performers.  
 **Primary Actor:** Designer  
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:** 
-* Designer has the access to send the basic information form of a performer performing in a play.  
-* The collected information is stored by system to create dashboard on our website.  
+* Designer has the access to send the basic information form of a performer performing in a play (FR 7).  
+* The collected information is stored by system to create dashboard on our website (FR 6).  
   
 **Use case:**  
   
 ![final basic information form](https://user-images.githubusercontent.com/31738866/42255136-dd208ef0-7f0f-11e8-9884-752d669701a7.PNG)  
   
-**6. Create show use case:**  
+**7. Create show use case:**  
   
 **Goal:** Designer login to system to create shows.  
 **Primary Actor:** Designer  
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Designer has the access to create plays and add performers for respective plays.  
+* Designer has the access to create plays and add performers for respective plays (FR 8).  
   
 **Use case:**  
   
 ![final show](https://user-images.githubusercontent.com/31738866/42255904-c826e040-7f13-11e8-9336-ee7fadf16b02.PNG)    
   
-**7. Assign Employee use case:**  
+**8. Assign Employee use case:**  
   
 **Goal:** Designer login to system to assign employee.  
 **Primary Actor:** Designer  
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Designer assigns an employee for designing a clothing item of a performer in a play through this tab and checks the progress of the clothing item.  
+* Designer assigns an employee for designing a clothing item of a performer in a play through this tab and checks the progress of the clothing item (FR 24).  
   
 **Use case:**  
   
 ![final employee assign](https://user-images.githubusercontent.com/31738866/42067581-72574d4a-7b0c-11e8-8508-3895eb6ebf4b.PNG)  
   
-**8. Shop pull list use case:**  
+**9. Shop pull list use case:**  
   
 **Goal:** Organization login to the system to access shop pull list.  
 **Primary Actor:** Designer, manager, lab students  
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Every member in organization has access to shop pull list information which consists of partial designer pull list information without edit access and also particular clothing measurements of a character for play.  
-* They also can decide the due date of item to be delivered before the play.  
+* Every member in organization has access to shop pull list information which consists of partial designer pull list information without edit access and also particular clothing measurements of a character for play (FR 19).  
+* They also can decide the due date of item to be delivered before the play (FR 11).  
   
 **Use case:**  
   
 ![final shop pull list](https://user-images.githubusercontent.com/31738866/42256855-349e7314-7f19-11e8-8d1b-6e0e625732ec.PNG)  
   
-**9. Find option use case:**  
+**10. Find option use case:**  
   
 **Goal:** Organization login to the system to access shop pull list.  
 **Primary Actor:** Designer, manager, lab students  
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Every member in organization can select the date view option for getting information on who are performing play on that day.  
-* Every member in organization can select a particular show to know who are performer in that play.  
-* Every member in organization can select a performer to get his complete details like what plays he performed and in performing.    
+* Every member in organization can select the date view option for getting information on who are performing play on that day (FR 14, 23).  
+* Every member in organization can select a particular show to know who are performer in that play (FR 16, 23).  
+* Every member in organization can select a performer to get his complete details like what plays he performed and in performing (FR 15, 23).    
   
 **Use case:**  
   
 ![final find](https://user-images.githubusercontent.com/31738866/42257674-3437a64e-7f1d-11e8-82d1-160422f300c3.PNG)  
   
-**10. Rental use case:**  
+**11. Rental use case:**  
   
 **Goal:** Organization login to the system to access Rental information.  
 **Primary Actor:** Designer, manager  
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Designer and manager have access to rental information tab where they can fill in the rental form which consists of the rented costume details, their date of rented and date of return.  
-* They also have an list in for the organization to view what items are rented.  
-* They also have an print option for the rented form to give the detailed list to rental persons.  
+* Designer and manager have access to rental information tab where they can fill in the rental form which consists of the rented costume details, their date of rented and date of return (FR 17).  
+* They also have an list in for the organization to view what items are rented (FR 18).  
+* They also have an print option for the rented form to give the detailed list to rental persons (FR 21).  
   
 **Use case:**  
   
