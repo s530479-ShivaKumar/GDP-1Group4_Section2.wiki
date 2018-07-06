@@ -57,6 +57,9 @@
 * Color
 * Notes
 * Sizes
+* Play date
+* date to deliver the item
+
 
 6. Storing Shop Pull List
 * Pulled list
@@ -67,6 +70,15 @@
 * Color
 * Notes
 * Sizes
+
+7. Rental list
+* Name
+* Email
+* Address
+* Phone Number
+* Renting item
+* Renting date
+* Return date
 
 
 ## Performer Details    
