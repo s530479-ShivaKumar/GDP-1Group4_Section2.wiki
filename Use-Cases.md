@@ -33,7 +33,7 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Designer will log in to the system to get a view of what projects are going on and who are the performers and their details for the play (FR 5,12).  
+* Designer will log in to the system to get a view of what projects are going on and who are the performers and their details for the play (FR 5).  
   
 **Use case:**  
   
@@ -46,7 +46,7 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Designer, manager, and lab students have access to view and take a performer's measurements (FR 9).  
+* Designer, manager, and lab students have access to view and take a performer's measurements (FR 9,12).  
 * They also have a column to store the date of measurements taken (FR 10).  
 
 **Use Case:**  
