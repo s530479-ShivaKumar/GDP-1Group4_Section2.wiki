@@ -101,5 +101,33 @@
 The main part of this database management plan is to store the performer measurement details and to arrange them in an systematic way so that it would be easy for both the designer and the lab students to figure out what are the measurements required for designing a costume for a performer and what is the exact color and shape the costume must be made with performers comfort. For this, we are going to store all his body measurements as mentioned above and we would like to store his medical allergies list so that there would be no concern in the future with the costume designed.  
 We would like to store the play details list and shop pull list so that the lab students will be well aware of the upcoming plays and make sure that all the costumes are designed and are check-listed in the list.  
   
-Coming to the ER diagram the main key entities are performer and designer. we have further divided our entities for storing the values appropriately as a costume, student organizers, play, measurements and designer pull list.  
+Coming to the ER diagram the main key entities are performer and designer. we have further divided our entities for storing the values appropriately as a costume, student organizers, play, measurements and designer pull list. 
+
+### Instructions for loading test data into the database:
+We are using MongoDB to store the information that is used for our application. Following are the steps.  
+**Step 1:** Open the command prompt and go to the bin location where mongo is installed and type the command mongod.exe and press enter. A server opens and waits for the connection on port 27017.  
+**Commands used: mongod.exe**<br/><br/>
+**Step 2:** Open another command prompt and navigate to bin location of mongo and type the command mogo.exe and press enter. The shell is connected to the port and is ready to use.  
+**Commands used: mongo.exe**<br/><br/>
+**Step 3:** Use command “show databases” in the shell to see the databases already in. Type “use testgdp” to use the testgdp database(if testgdp is not present, one is created for you with the name testgdp).  
+**Commands used: 	show databases, use testgdp**<br/><br/>
+**Step 4:** Use command “show collections” to see the collections present in testgdp database. To create a collection and insert the data, use the command “db.employeeDetails.insertMany([data])”.  
+**Commands used: 	show collections, Db.employeeDetails.insertMany()**<br/><br/>
+ ![image](https://user-images.githubusercontent.com/31738370/42399825-e95b8c84-8134-11e8-981f-9814d0b896f9.png)<br/><br/> 
+  
+
+**Step 5:** To view the stored data, use the command “db.employeeDetails.find()” . Use “db.employeeDetails.find().pretty()” for proper visual representation of the data.<br/><br/>
+
+**Commands used: db.employeeDetails.find(), db.employeeDetails.find().pretty()**<br/><br/>
+![image](https://user-images.githubusercontent.com/31738370/42399860-09289868-8135-11e8-8ae9-60521d45b7fe.png)<br/><br/> 
+ 
+
+**Step 6:** Use steps 5 and 6 to load other data into the database  
+Other data: 	Performer information  
+		Performer Measurements  
+		Play details  
+		Designer pull list  
+		Shop pull list    
+			
+ 
 
