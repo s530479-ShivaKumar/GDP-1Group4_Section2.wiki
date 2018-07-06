@@ -7,7 +7,7 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Every organization member must first signup to the website so that they can login to costume designer website (FR 1).  
+* Every organization member must first signup to the website so that they can login to costume designer website ([FR 1](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#12)).  
   
 **Use case:**  
   
@@ -20,7 +20,7 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Every organization member enter their login credentials to have a view of costume designing home page (FR 2,3,4).  
+* Every organization member enter their login credentials to have a view of costume designing home page ([FR 2, 3, 4](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#13)).  
   
 **Use case:**  
   
@@ -33,7 +33,7 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Designer will log in to the system to get a view of what projects are going on and who are the performers and their details for the play (FR 5).  
+* Designer will log in to the system to get a view of what projects are going on and who are the performers and their details for the play ([FR 5](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#16)).  
   
 **Use case:**  
   
@@ -46,8 +46,8 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Designer, manager, and lab students have access to view and take a performer's measurements (FR 9,12).  
-* They also have a column to store the date of measurements taken (FR 10).  
+* Designer, manager, and lab students have access to view and take a performer's measurements ([FR 9, 12](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#20)).  
+* They also have a column to store the date of measurements taken ([FR 10](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#21)).  
 
 **Use Case:**  
 
@@ -60,7 +60,7 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Designer only has the admin access to modify the measurements of a performer (FR 13).  
+* Designer only has the admin access to modify the measurements of a performer ([FR 13](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#24)).  
   
 **Use case:**  
   
@@ -73,8 +73,8 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:** 
-* Designer has the access to send the basic information form of a performer performing in a play (FR 7).  
-* The collected information is stored by system to create dashboard on our website (FR 6).  
+* Designer has the access to send the basic information form of a performer performing in a play ([FR 7](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#18)).  
+* The collected information is stored by system to create dashboard on our website ([FR 6](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#17)).  
   
 **Use case:**  
   
@@ -87,7 +87,7 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Designer has the access to create plays and add performers for respective plays (FR 8).  
+* Designer has the access to create plays and add performers for respective plays ([FR 8](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#19)).  
   
 **Use case:**  
   
@@ -100,7 +100,7 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Designer assigns an employee for designing a clothing item of a performer in a play through this tab and checks the progress of the clothing item (FR 24).  
+* Designer assigns an employee for designing a clothing item of a performer in a play through this tab and checks the progress of the clothing item ([FR 24](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#35)).  
   
 **Use case:**  
   
@@ -113,8 +113,8 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Every member in organization has access to shop pull list information which consists of partial designer pull list information without edit access and also particular clothing measurements of a character for play (FR 19).  
-* They also can decide the due date of item to be delivered before the play (FR 11).  
+* Every member in organization has access to shop pull list information which consists of partial designer pull list information without edit access and also particular clothing measurements of a character for play ([FR 19](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#30)).  
+* They also can decide the due date of item to be delivered before the play ([FR 11](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#22)).  
   
 **Use case:**  
   
@@ -127,9 +127,9 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Every member in organization can select the date view option for getting information on who are performing play on that day (FR 14, 23).  
-* Every member in organization can select a particular show to know who are performer in that play (FR 16, 23).  
-* Every member in organization can select a performer to get his complete details like what plays he performed and in performing (FR 15, 23).    
+* Every member in organization can select the date view option for getting information on who are performing play on that day ([FR 14, 23](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#25)).  
+* Every member in organization can select a particular show to know who are performer in that play ([FR 16, 23](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#27)).  
+* Every member in organization can select a performer to get his complete details like what plays he performed and in performing ([FR 15, 23](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#26)).    
   
 **Use case:**  
   
@@ -142,9 +142,9 @@
 **Scope:** Stephi's office  
 **Level:** Primary function  
 **Story:**  
-* Designer and manager have access to rental information tab where they can fill in the rental form which consists of the rented costume details, their date of rented and date of return (FR 17).  
-* They also have an list in for the organization to view what items are rented (FR 18).  
-* They also have an print option for the rented form to give the detailed list to rental persons (FR 21).  
+* Designer and manager have access to rental information tab where they can fill in the rental form which consists of the rented costume details, their date of rented and date of return ([FR 17](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#28)).  
+* They also have an list in for the organization to view what items are rented ([FR 18](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#29)).  
+* They also have an print option for the rented form to give the detailed list to rental persons ([FR 21](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list/#32)).  
   
 **Use case:**  
   
