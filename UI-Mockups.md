@@ -5,28 +5,28 @@
 ###  b. Login page
 ![login](https://user-images.githubusercontent.com/31742996/42404970-80a6c90e-8154-11e8-8b46-6186cba14e47.PNG)
 ###  c. Home page
-![home](https://user-images.githubusercontent.com/31742996/42405032-91323974-8155-11e8-952d-29d627d088e6.PNG)
-![home 2](https://user-images.githubusercontent.com/31742996/42405034-9dab9e7a-8155-11e8-804c-d675ebf11fb7.PNG)
-![home date](https://user-images.githubusercontent.com/31742996/42405035-a152b400-8155-11e8-945a-bae098f084bf.PNG)
-![home employee](https://user-images.githubusercontent.com/31742996/42405038-a4878114-8155-11e8-9677-135b24118ecd.PNG)
-![home final](https://user-images.githubusercontent.com/31742996/42405040-a676d7a4-8155-11e8-9749-7f29dcfaf40b.PNG)
+![home 1](https://user-images.githubusercontent.com/31742996/42405362-4a2bd3f0-815a-11e8-8a12-03ff158e3632.PNG)
+![home 2](https://user-images.githubusercontent.com/31742996/42405363-4c7e6078-815a-11e8-859e-cd371a11da1a.PNG)
+![home 3](https://user-images.githubusercontent.com/31742996/42405365-4e466b4e-815a-11e8-8b25-3bb03e7eb45a.PNG)
+![home 4](https://user-images.githubusercontent.com/31742996/42405366-4ffd419c-815a-11e8-9156-b6410d31b206.PNG)
+![home 5](https://user-images.githubusercontent.com/31742996/42405367-53779d4a-815a-11e8-9b10-1ad25f9932bb.PNG)
 ###  d. Rental page
-![rental](https://user-images.githubusercontent.com/31742996/42405049-cf755d24-8155-11e8-86bf-ca27573b3dd0.PNG)
+![rental 1](https://user-images.githubusercontent.com/31742996/42405373-65892c10-815a-11e8-99ae-10d1c2bd8c6c.PNG)
 ###  e. Rental form page
-![rental form](https://user-images.githubusercontent.com/31742996/42405050-d20daabe-8155-11e8-9098-d978c81b2742.PNG)
+![rental 2](https://user-images.githubusercontent.com/31742996/42405378-742b3a24-815a-11e8-9546-fcdec2f46ee8.PNG)
 ###  f. Rental list page
-![rental list](https://user-images.githubusercontent.com/31742996/42405054-d40b94ca-8155-11e8-99cd-05f92070c9f4.PNG)
+![rental 3](https://user-images.githubusercontent.com/31742996/42405380-7fa94918-815a-11e8-86d2-722e3c2d6128.PNG)
 ###  g. Find Performer page
-![find](https://user-images.githubusercontent.com/31742996/42405065-faa0bb42-8155-11e8-899b-12b2ec9037fe.PNG)
+![find 1](https://user-images.githubusercontent.com/31742996/42405389-972409d4-815a-11e8-9052-5b8e8926f895.PNG)
 ###  h. Find Performer based on performer name
-![find pname](https://user-images.githubusercontent.com/31742996/42405068-05d38db4-8156-11e8-904b-4a6d3bdb7b02.PNG)
-![find pname done](https://user-images.githubusercontent.com/31742996/42405066-fd573c26-8155-11e8-9fe5-88bb211bc636.PNG)
+![find 2](https://user-images.githubusercontent.com/31742996/42405392-a320527e-815a-11e8-8a0e-1b4f7a3e51b1.PNG)
+![find 3](https://user-images.githubusercontent.com/31742996/42405393-a5201a46-815a-11e8-969b-5c9087857ed7.PNG)
 ###  i. Find Performer based on performer play
-![find play](https://user-images.githubusercontent.com/31742996/42405070-08d05218-8156-11e8-9af1-ba3724caac57.PNG)
-![find play done](https://user-images.githubusercontent.com/31742996/42405071-0ad643d8-8156-11e8-947e-b278a3c55c66.PNG)
+![rental 4](https://user-images.githubusercontent.com/31742996/42405398-b7fa451a-815a-11e8-8be8-62f47d59c5b4.PNG)
+![rental 5](https://user-images.githubusercontent.com/31742996/42405399-b9bcafb4-815a-11e8-8c46-8cf056399c8a.PNG)
 ###  j. Find Performer based on performer date
-![find date](https://user-images.githubusercontent.com/31742996/42405072-0cc12348-8156-11e8-8423-1fe468d047bd.PNG)
-![find datedone](https://user-images.githubusercontent.com/31742996/42405073-0ebcaf6e-8156-11e8-83f1-27729f08a1c6.PNG)
+![rental 6](https://user-images.githubusercontent.com/31742996/42405400-bb590124-815a-11e8-83ce-fd9d85a23d90.PNG)
+![rental 7](https://user-images.githubusercontent.com/31742996/42405403-bce24d48-815a-11e8-8c6c-309caebc3a14.PNG)
 
 
 
