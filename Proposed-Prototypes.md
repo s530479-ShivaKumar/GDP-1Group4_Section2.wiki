@@ -9,13 +9,13 @@
 ## 1. Designing an email system to send basic information collection form.  
   
 ###  a. Mail received
-![whatsapp image 2018-06-29 at 5 58 21 pm](https://user-images.githubusercontent.com/31738370/42118262-7c7a0ed2-7bc7-11e8-80b0-fd01c3f93706.jpeg)  
-  
+![1](https://user-images.githubusercontent.com/31742996/42406785-3add6ae8-8174-11e8-9474-f8a031f77623.PNG)
+ 
 ### b. Click to open form
-![whatsapp image 2018-06-29 at 5 58 21 pm 1](https://user-images.githubusercontent.com/31738370/42118322-d37ec290-7bc7-11e8-9fbf-176b6aca4b56.jpeg)
+![2](https://user-images.githubusercontent.com/31742996/42406786-3c6c54fa-8174-11e8-9e8d-982e67d6acff.PNG)
   
 ### c. Fill the form and submit
-![whatsapp image 2018-06-29 at 5 58 21 pm 2](https://user-images.githubusercontent.com/31738370/42118339-eb0a675c-7bc7-11e8-871f-9983053f6198.jpeg)  
+![87ec5000-a742-45c0-a968-491349a2f8d2](https://user-images.githubusercontent.com/31742996/42406787-3e68beb0-8174-11e8-8857-9ba399db6ac6.jpg)
   
 ## 2. Designing a modal view of measurement window in performers information tab.  
   
