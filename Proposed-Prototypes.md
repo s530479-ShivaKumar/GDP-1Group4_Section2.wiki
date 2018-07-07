@@ -4,9 +4,9 @@
 * Designing an email system to send basic information collection form.  
 * Designing a modal view of measurement window in performers information tab.  
   
-## We designed sample functional prototypes and attached the following pics below:  
+### We designed sample functional prototypes and attached the following pics below:  
   
-## 1. Designing an email system to send basic information collection form.  
+### 1. Designing an email system to send basic information collection form.  
   
 ###  a. Mail received
 ![1](https://user-images.githubusercontent.com/31742996/42406785-3add6ae8-8174-11e8-9474-f8a031f77623.PNG)
@@ -17,7 +17,7 @@
 ### c. Fill the form and submit
 ![87ec5000-a742-45c0-a968-491349a2f8d2](https://user-images.githubusercontent.com/31742996/42406787-3e68beb0-8174-11e8-8857-9ba399db6ac6.jpg)
   
-## 2. Designing a modal view of measurement window in performers information tab.  
+### 2. Designing a modal view of measurement window in performers information tab.  
   
 ### a. Home Page
 ![screenshot 137](https://user-images.githubusercontent.com/31713727/42183889-14d31ae6-7e09-11e8-9e6e-ca5e6e1316d6.png)
