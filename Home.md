@@ -18,7 +18,9 @@ Link for Non-Functional Requirement List: [Non-Functional Requirement List ](htt
   
 Link for Data manangement plan: [Data Management Plan](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Data-Management-Plan)  
 
-Link for Proposed Prototypes: [Proposed Prototypes](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Proposed-Prototypes)  
+Link for Proposed Prototypes: [Proposed Prototypes](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Proposed-Prototypes)
+
+Link for UI moqups: [UI Moqups](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/UI-Mockups) 
   
 ## Meeting Minutes:  
   
