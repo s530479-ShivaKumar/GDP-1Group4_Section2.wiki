@@ -4,7 +4,7 @@
 3<a id="14"></a>. The system SHALL accept the login credentials of the designer([use case 2](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Use-Cases/#2)).[Priority #19]   
 4<a id="15"></a>. The system SHALL authenticate the login credentials([use case 2](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Use-Cases/#2)).[Priority #20]   
 5<a id="16"></a>. The system SHALL provide a list of performers on logging in(Designer pull list)([use case 3](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Use-Cases/#3)).[Priority #3]  
-6<a id="17"></a>. The system SHALL provide a form to collect basic information about the performers([use case 6](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Use-Cases/#6)). [Priority #1] 
+6<a id="17"></a>. The system SHALL provide a form to collect basic information about the performers([use case 6](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Use-Cases/#6)).[Priority #1]  
 7<a id="18"></a>. The system SHALL be able to send the basic information collection form to performers([use case 6](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Use-Cases/#6)).[Priority #2]  
 8<a id="19"></a>. The system SHALL be able to create a show by an designer([use case 7](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Use-Cases/#7)).[Priority #4]   
 9<a id="20"></a>. The system SHALL provide a form or page to store the measurements of a performer by an employee([use case 4](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Use-Cases/#4)).[Priority #5]   
