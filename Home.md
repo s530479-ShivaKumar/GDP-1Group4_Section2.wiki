@@ -2,29 +2,30 @@
   
 ## Project Information:  
   
-Link for Project Charter: [Project Charter](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Project-Charter)  
+[Project Charter](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Project-Charter)  
   
-Link for About the Developers: [About the Developers](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/About-the-Developers)  
+[About the Developers](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/About-the-Developers)  
   
-Link for Problem Statement: [Problem Statement](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Problem-Statement)  
+[Problem Statement](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Problem-Statement)  
   
 ## Design:  
     
-Link for Use Cases: [Use Cases](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Use-Cases)  
+[Use Cases](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Use-Cases)  
   
-Link for Functional Requirement List: [Functional Requirement List](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list)  
+[Functional Requirement List](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Functional-requirements-list)  
   
-Link for Non-Functional Requirement List: [Non-Functional Requirement List ](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Non-Functional_Requirement_List)  
+[Non-Functional Requirement List ](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Non-Functional_Requirement_List)  
   
-Link for Data manangement plan: [Data Management Plan](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Data-Management-Plan)  
+[Data Management Plan](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Data-Management-Plan)  
 
-Link for Proposed Prototypes: [Proposed Prototypes](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Proposed-Prototypes)
+[Proposed Prototypes](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Proposed-Prototypes)
 
-Link for UI moqups: [UI Moqups](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/UI-Mockups) 
+[UI Moqups](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/UI-Mockups)  
   
 ## Meeting Minutes:  
   
-Link for Client Meeting Minutes: [Client Meeting Minutes](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Client-Meeting-Minutes)  
+[Client Meeting Minutes](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Client-Meeting-Minutes)  
   
 ## Development:  
   
+[Week 1 Iteration Plan](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Week-1-Iteration)  
