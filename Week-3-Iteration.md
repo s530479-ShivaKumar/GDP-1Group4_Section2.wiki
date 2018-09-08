@@ -10,10 +10,10 @@
 
 | Student        |    Task          |   Verification      |
 | -------------  |:-----------------:| ----------------------:|
-|   Naveen Kumar Puvvada    | 1. Saving basic information form to database. <br> 2. Creating plays page. | 1. Check whether the details entered in the form are saved in mLab cloud host. <br> 2. Demonstrating the plays tab and check its routing.|  
-|   Shiva Kumar Mutukula    | 1. Validating the fields in basic information form and rental form. <br> 2. Connecting basic information form to database. |  1. Testing whether all the fields have appropriate dialog messages for error. <br> 2. Check whether the database has the name of collection and send a few fields to the database.|  
-|   Meghana Mayluri   |  1. Connecting rental page to database. <br> 2. Adding styles to login page. | 1. Check whether the database has the name of collection and send a few fields to the database.<br> 2. Demonstrate whether the styles are applied to login page. | 
-|   Shiva Sai Nadipeneni   | 1. Modifying rental page with required fields after discussing with client. <br> 2. Adding print function to rental page. | 1. Check whether all the fields are created in the page. <br> 2. Check whether the page is directed to the print tab. |  
+|   Naveen Kumar Puvvada    | 1. Saving basic information form to database. <br> 2. Creating plays page. | 1. Check whether the details entered in the form are saved in mLab cloud host. <br> 2. Demonstrating and navigating the plays tab.|  
+|   Shiva Kumar Mutukula    | 1. Validating the fields in basic information form and rental form. <br> 2. Connecting basic information form to database. |  1. Appropriate dialog messages should appear in case of missing fields. <br> 2.The database should have the name of collection and check whether details are send to the database.|  
+|   Meghana Mayaluri   |  1. Connecting rental page to database. <br> 2. Adding styles to login page. | 1. he database should have the name of collection and check whether details are send to the database.<br> 2. Run the page and verify whether the styles are applied to login page. | 
+|   Shiva Sai Nadipeneni   | 1. Modify rental page with required fields after discussing with client. <br> 2. Adding print function to rental page. | 1. All the fields must be  created in the rental page. <br> 2. Verify whether the page is directed to the print tab. |  
 |   Akhil Ravipati   | 1. Creating forgot username and password for login page. |  1. Check whether appropriate mails are send for the correct user and they can have a reset link. |  
 
 ### A concrete plan for demonstrating that every task has been completed.
