@@ -1,0 +1,21 @@
+## Week 2 Iteration Plan
+
+### What tasks from the previous iteration plan did not get completed?  Why did they not get completed?
+
+1. Validating all fields in basic information form and rental form. - Rental page all fields were not appropriate and we are still working on some fields in basic information form so we taught of doing all the validations after client meeting.
+
+### Which tasks from the previous iteration plan will you move to this current plan?
+
+1. Validating all fields in basic information form and rental form.
+
+| Student        |    Task          |   Verification      |
+| -------------  |:-----------------:| ----------------------:|
+|   Naveen Kumar Puvvada    | 1. Saving basic information form to database. <br> 2. Creating plays page. | 1. Check whether the details entered in the form are saved in mLab cloud host. <br> 2. Demonstrating the plays tab and check its routing.|  
+|   Shiva Kumar Mutukula    | 1. Validating the fields in basic information form and rental form. <br> 2. Connecting basic information form to database. |  1. Testing whether all the fields have appropriate dialog messages for error. <br> 2. Check whether the database has the name of collection and send a few fields to the database.|  
+|   Meghana Mayluri   |  1. Connecting rental page to database. <br> 2. Adding styles to login page. | 1. Check whether the database has the name of collection and send a few fields to the database.<br> 2. Demonstrate whether the styles are applied to login page. | 
+|   Shiva Sai Nadipeneni   | 1. Modifying rental page with required fields after discussing with client. <br> 2. Adding print function to rental page. | 1. Check whether all the fields are created in the page. <br> 2. Check whether the page is directed to the print tab. |  
+|   Akhil Ravipati   | 1. Creating forgot username and password for login page. |  1. Check whether appropriate mails are send for the correct user and they can have a reset link. |  
+
+### A concrete plan for demonstrating that every task has been completed.
+
+* We will coordinate our work and have meetings regularly so that we can know the progress on our current works and since we have holidays this week we would try to utilize them well and finish our tasks in time and try to move on with extra work on project.
