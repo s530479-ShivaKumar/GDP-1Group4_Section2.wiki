@@ -53,3 +53,62 @@ In the second meeting with the client, we discussed about
 2. Why do you need a dropdown list of performers on the designer pull list?  
 3. Do you need an option to have an assigned employee for designing a particular clothing item?  
 4. Can we use a web page to store the measurement details of the performer instead of google form?  
+
+## Meeting 3
+
+<strong>Date</strong>: 09/10/2018 <br>
+<strong>Meeting minutes</strong>: 20 minutes <br>
+<strong>Time</strong> : 9:00 AM to 9:20 AM <br>
+<strong>Location</Strong>: Ron Houston Center For the Performing Arts <br>
+<Strong>Group Attendees</strong>: Akhil Ravipati, Siva Sai Nadipeneni, Shiva Kumar Mutukula, Naveen Puvvada, Meghana Mayaluri <br>
+<strong>Agenda</strong>: To demonstrate the web application to the client and note the changes suggested by the client.
+ <br>
+<strong>Meeting Notes:</strong>  
+<strong>Specific questions asked and Answers given:</strong>  
+  
+<strong>Meghana Mayaluri:</strong><br>
+  
+<strong>Q.</strong> Do you need the delete performer button?  
+<strong>A.</strong> Yes it would be better if it is viewable untill specified date.  
+  
+<strong>Q.</strong> Will it be a benefit if you have a print functionality to the rental page?  
+<strong>A.</strong> Sure,it would be a better thing if I have one.  
+  
+**Naveen Puvvada:**  
+  
+<strong>Q.</strong> Would it be helpful if you have a contact page?  
+<strong>A.</strong> It might be useful for people to visit my office without any confusion and mention it as room no 17.  
+  
+<strong>Q.</strong> Do you have anymore suggestion for us regarding the requirements?  
+<strong>A.</strong> Till now you are going in a right path without any mistakes,if I have anymore will mail you.  
+  
+**Akhil Ravipati:**  
+  
+<strong>Q.</strong> Do you want to have background images to the application or shall we remove it?  
+<strong>A.</strong> You could keep them and I like the background image you kept which relates to my work.  
+  
+<strong>Q.</strong> Is it okay if we store the measurements in the home page and should we make it editable at any time?  
+<strong>A.</strong> Yes,it would be a better choice for me to edit and the way you designed the upper,lower,other measurements might be easy to handle.  
+  
+**Siva Sai Nadipeneni:**  
+  
+<strong>Q. </strong>Do you want to run the applicaton with the server or shall we host the application?  
+<strong>A.</strong> Previously I had the project that works on the server and got a bit knowledge regarding it.  
+  
+**Shiva Kumar Mutukula:**  
+  
+<strong>Question by client.</strong> Is there a chance to run the application without running all those?  
+<strong>A.</strong> We can run the application by hosting it in heroku that will be done soon after completion of the database.  
+  
+<strong>Q.</strong> Do you have the internet facility available throughout the building so that the application could work fast?  
+<strong>A.</strong> Yes we have internet available in my office but it wont have a proper connection in the basement.
+  
+**Action items:**  
+   
+* What have you decided you will show the client in your next meeting?  
+Add plays page based on the play details given by client.  
+Add performer information and assign an employee for each performer.  
+  
+* When is the next meeting?  
+Our next client meeting would be probably on 21st September based on the further development.  
+  
