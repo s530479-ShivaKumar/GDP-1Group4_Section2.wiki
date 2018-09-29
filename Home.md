@@ -33,3 +33,4 @@
 [Week 3 Iteration Plan](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Week-3-Iteration)  
 [Week 4 Iteration Plan](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Week-4-Iteration)  
 [Week 5 Iteration Plan](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Week-5-Iteration)
+[Week 6 Iteration Plan](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Week-6-Iteration-Plan)
