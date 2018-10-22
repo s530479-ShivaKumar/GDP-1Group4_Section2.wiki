@@ -36,4 +36,6 @@
 [Week 6 Iteration Plan](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Week-6-Iteration-Plan)  
 [Week 7 Iteration Plan](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Week-7-Iteration)  
 
-## Burndown Checklist
+## Burndown Checklist:
+
+[Link to Burndown checklist](https://trello.com/b/5IxvPxnt/gdp)
