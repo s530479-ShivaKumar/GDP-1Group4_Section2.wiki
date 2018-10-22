@@ -38,4 +38,4 @@
 
 ## Burndown Checklist:
 
-[Link to Burndown checklist](https://trello.com/b/5IxvPxnt/gdp)
+[Burndown Checklist](https://trello.com/b/5IxvPxnt/gdp)
