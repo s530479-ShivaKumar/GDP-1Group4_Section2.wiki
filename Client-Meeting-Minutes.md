@@ -111,4 +111,64 @@ Add performer information and assign an employee for each performer.
   
 * When is the next meeting?  
 Our next client meeting would be probably on 21st September based on the further development.  
+
+## Meeting 4
+
+<strong>Date</strong>: 10/24/2018 <br>
+<strong>Meeting minutes</strong>: 20 minutes <br>
+<strong>Time</strong> : 9:00 AM to 9:20 AM <br>
+<strong>Location</Strong>: Ron Houston Center For the Performing Arts <br>
+<Strong>Group Attendees</strong>: Akhil Ravipati, Siva Sai Nadipeneni, Shiva Kumar Mutukula, Naveen Puvvada, Meghana Mayaluri <br>
+<strong>Agenda</strong>: To demonstrate the advancements made in web application to the client and note the additional functional requirements suggested by client.
+ <br>
+<strong>Meeting Notes:</strong>  
+<strong>Specific questions asked and Answers given:</strong>  
+  
+<strong>Meghana Mayaluri:</strong><br>
+  
+<strong>Q.</strong> Do you want to delete the play information after the play end date?  
+<strong>A.</strong> Yes it would be better if you delete after the play end date,I will create a play whenever there are performers for the respective play.  
+
+<strong>Q.</strong> What fields you need to make visible for the wardrobe manager?  
+<strong>A.</strong> They shouldn't have an access to send access code and they cant delete performer. 
+
+  
+**Naveen Puvvada:**  
+  
+<strong>Q.</strong> Do you want to assign a due date for a costume or else you need it to be in the basic information form given by the performer?  
+<strong>A.</strong> No I know when the play will be held I will be assign the due date.  
+
+<strong>Q.</strong> Do want to have multiple drop down selection for the color field?  
+<strong>A.</strong> Yes I need the multiple selections for colors in a way that it could be paired with the clothing item.  
+  
+
+**Akhil Ravipati:**  
+  
+<strong>Q.</strong> What is the difference between shoes and dance shoes?  
+<strong>A.</strong> Shoes field is just for the performer to select the size from the drop down ranging from 5.5-15 whereas dance shoes is an optional field.  
+  
+<strong>Q.</strong> Do you want to have a separate wardrobe manager account ?  
+<strong>A.</strong> Yes,it would be a better choice for me to have an account for that so they can perform few basic steps when I am not in the shop.
+  
+**Siva Sai Nadipeneni:**  
+  
+<strong>Q. </strong> Do you want to have the due date in the designer pull list?  
+<strong>A.</strong> It would be helpful if it is present in the shop pull list so that the lab students could work on it before date.  
+  
+**Shiva Kumar Mutukula:**  
+  
+<strong>Q.</strong> Do you want to make any changes for the fields in the designer pull list?  
+<strong>A.</strong> I think it should be multiple drop-down selection for the clothing item as there could be more than one costume to be designed for some performers.  
+  
+<strong>Q.</strong> Are there any other fields to be hidden for the lab students in the organisation ?  
+<strong>A.</strong> I would be perfect if they wouldn't be able to update the measurements.
+
+**Action items:**  
+   
+* What have you decided you will show the client in your next meeting?  
+Complete the multiple drop down selecting functionality.  
+Make changes to the access levels according to the client requirement.
+
+* When is the next meeting?  
+Our next client meeting would be probably on 7th November.  
   
