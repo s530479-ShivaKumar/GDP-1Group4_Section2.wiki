@@ -79,8 +79,8 @@ In the second meeting with the client, we discussed about
 <strong>Q.</strong> Would it be helpful if you have a contact page?  
 <strong>A.</strong> It might be useful for people to visit my office without any confusion and mention it as room no 17.  
   
-<strong>Q.</strong> Do you have anymore suggestion for us regarding the requirements?  
-<strong>A.</strong> Till now you are going in a right path without any mistakes,if I have anymore will mail you.  
+<strong>Q.</strong> Do you have any more suggestion for us regarding the requirements?  
+<strong>A.</strong> Till now you are going on the right path without any mistakes, if I have any more will mail you.  
   
 **Akhil Ravipati:**  
   
@@ -88,29 +88,29 @@ In the second meeting with the client, we discussed about
 <strong>A.</strong> You could keep them and I like the background image you kept which relates to my work.  
   
 <strong>Q.</strong> Is it okay if we store the measurements in the home page and should we make it editable at any time?  
-<strong>A.</strong> Yes,it would be a better choice for me to edit and the way you designed the upper,lower,other measurements might be easy to handle.  
+<strong>A.</strong> Yes,it would be a better choice for me to edit and the way you designed the upper, lower, other measurements might be easy to handle.  
   
 **Siva Sai Nadipeneni:**  
   
-<strong>Q. </strong>Do you want to run the applicaton with the server or shall we host the application?  
+<strong>Q. </strong>Do you want to run the application with the server or shall we host the application?  
 <strong>A.</strong> Previously I had the project that works on the server and got a bit knowledge regarding it.  
   
 **Shiva Kumar Mutukula:**  
   
 <strong>Question by client.</strong> Is there a chance to run the application without running all those?  
-<strong>A.</strong> We can run the application by hosting it in heroku that will be done soon after completion of the database.  
+<strong>A.</strong> We can run the application by hosting it in Heroku that will be done soon after completion of the database.  
   
 <strong>Q.</strong> Do you have the internet facility available throughout the building so that the application could work fast?  
-<strong>A.</strong> Yes we have internet available in my office but it wont have a proper connection in the basement.
+<strong>A.</strong> Yes, we have internet available in my office but it won't have a proper connection in the basement.
   
 **Action items:**  
    
 * What have you decided you will show the client in your next meeting?  
-Add plays page based on the play details given by client.  
+Add plays page based on the play details given by the client.  
 Add performer information and assign an employee for each performer.  
   
 * When is the next meeting?  
-Our next client meeting would be probably on 21st September based on the further development.  
+Our next client meeting would be probably on 21st September based on further development.  
 
 ## Meeting 4
 
@@ -127,25 +127,25 @@ Our next client meeting would be probably on 21st September based on the further
 <strong>Meghana Mayaluri:</strong><br>
   
 <strong>Q.</strong> Do you want to delete the play information after the play end date?  
-<strong>A.</strong> Yes it would be better if you delete after the play end date,I will create a play whenever there are performers for the respective play.  
+<strong>A.</strong> Yes, it would be better if you delete after the play end date, I will create a play whenever there are performers for the respective play.  
 
-<strong>Q.</strong> What fields you need to make visible for the wardrobe manager?  
-<strong>A.</strong> They shouldn't have an access to send access code and they cant delete performer. 
+<strong>Q.</strong> What fields do you need to make visible for the wardrobe manager?  
+<strong>A.</strong> They shouldn't have an access to send access code and they can't delete performer. 
 
   
 **Naveen Puvvada:**  
   
 <strong>Q.</strong> Do you want to assign a due date for a costume or else you need it to be in the basic information form given by the performer?  
-<strong>A.</strong> No I know when the play will be held I will be assign the due date.  
+<strong>A.</strong> No I know when the play will be held I will be assigned the due date.  
 
-<strong>Q.</strong> Do want to have multiple drop down selection for the color field?  
-<strong>A.</strong> Yes I need the multiple selections for colors in a way that it could be paired with the clothing item.  
+<strong>Q.</strong> Do want to have multiple drop-down selections for the color field?  
+<strong>A.</strong> Yes, I need the multiple selections for colors in a way that it could be paired with the clothing item.  
   
 
 **Akhil Ravipati:**  
   
 <strong>Q.</strong> What is the difference between shoes and dance shoes?  
-<strong>A.</strong> Shoes field is just for the performer to select the size from the drop down ranging from 5.5-15 whereas dance shoes is an optional field.  
+<strong>A.</strong> Shoe field is just for the performer to select the size from the drop-down ranging from 5.5-15 whereas dance shoes is an optional field.  
   
 <strong>Q.</strong> Do you want to have a separate wardrobe manager account ?  
 <strong>A.</strong> Yes,it would be a better choice for me to have an account for that so they can perform few basic steps when I am not in the shop.
@@ -157,16 +157,16 @@ Our next client meeting would be probably on 21st September based on the further
   
 **Shiva Kumar Mutukula:**  
   
-<strong>Q.</strong> Do you want to make any changes for the fields in the designer pull list?  
-<strong>A.</strong> I think it should be multiple drop-down selection for the clothing item as there could be more than one costume to be designed for some performers.  
+<strong>Q.</strong> Do you want to make any changes to the fields in the designer pull list?  
+<strong>A.</strong> I think it should be multiple drop-down selections for the clothing item as there could be more than one costume to be designed for some performers.  
   
-<strong>Q.</strong> Are there any other fields to be hidden for the lab students in the organisation ?  
-<strong>A.</strong> I would be perfect if they wouldn't be able to update the measurements.
+<strong>Q.</strong> Are there any other fields to be hidden for the lab students in the organization?  
+<strong>A.</strong> It would be perfect if they wouldn't be able to update the measurements.
 
 **Action items:**  
    
 * What have you decided you will show the client in your next meeting?  
-Complete the multiple drop down selecting functionality.  
+Complete the multiple dropdown selecting functionality.  
 Make changes to the access levels according to the client requirement.
 
 * When is the next meeting?  
