@@ -16,10 +16,9 @@ The following are the tools/services used to run the costume designing applicati
 * BootStrap framework for responsive design
 * Randomstring
 * Crypto
-* Connect-flash
-* cookie-parser
+* Flash
 * EJS templating engine  
-* Async
+
 
 ## Directions to set up a development environment:  
 
@@ -41,7 +40,7 @@ Next step is to clone this repository to your local machine in windows os:
 
 * Install nodemon globally to enable updates.
 
-To automatically restart the application whenever the changes are detected in the file directory we use the tool nodemon. Right-click on the folder => click Git Bash Here => Enter the following commands
+To automatically restart the application whenever the changes are detected in the file directory we use the tool nodemon. Right-click on the folder => Click "Open Command Window Here as Administrator" => Enter the following commands
 
 ```
 > npm install -g nodemon
@@ -60,15 +59,15 @@ Run npm install before you run the application to install all the dependencies i
 
 We use nodemon main to start the application server.
 
-* Right-click on the folder => click Git Bash Here => Enter the following command: 
+* Right-click on the folder => Click "Open Command Window Here as Administrator" => Enter the following command: 
 ```
 > nodemon main.js
 ```
 You will be stated that server started on port 8089
 
-* Open your browser and enter [http://localhost:8089/users/login](http://localhost:8089/users/login)
+* Open your browser and enter [http://localhost:8089/](http://localhost:8089/)
 
-* Press CTRL+C to exit the application.
+* Press CTRL+C to stop the web application in command window.
 
 ### Building and editing the code
 
