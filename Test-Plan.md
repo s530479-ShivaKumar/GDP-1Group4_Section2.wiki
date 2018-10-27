@@ -8,7 +8,7 @@
 
 ### Introduction
 
-The main purpose of this document is to describe about how we are going to test our project. We are going to test and make sure that we can deliver our project error free and can run on any environment. We need to develop an plan on how we can test UI by using selenium.  
+The main purpose of this document is to describe about how we are going to test our project and make sure that we can deliver our project error free and can run on any environment. We need to develop a plan on how we can test UI by using selenium.  
 
 ### References
 
@@ -53,7 +53,6 @@ The main purpose of this document is to describe about how we are going to test 
 
 * Unit testing (Mocha)
 * UI testing (Selenium)
-* Acceptance testing (User)
 
 ### Test Deliverables
 
@@ -61,11 +60,11 @@ The main purpose of this document is to describe about how we are going to test 
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 1      | System accepts the login credentials register | Unit | | |
-| FR 2      | System SHALL accept the login credentials of employees | Unit | | |
-| FR 3      | System SHALL accept the login credentials of designer | Unit | | |
-| FR 4      | System SHALL authenticate the login credentials  | Unit | | |
-| FR 4      | System SHALL authenticate the login credentials  | UI | | |
+| FR 1      | System accepts the login credentials to register | Unit | | |
+| FR 2      | System accepts the login credentials of employees | Unit | | |
+| FR 3      | System accepts the login credentials of designer | Unit | | |
+| FR 4      | System authenticates the login credentials  | Unit | | |
+| FR 4      | System authenticates the login credentials  | UI | | |
 
 #### Sending email 
 
@@ -86,8 +85,8 @@ The main purpose of this document is to describe about how we are going to test 
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 8      | Create a show by an designer | Unit | | |
-| FR 8      | Create a show by an designer | UI (selenium) | | |
+| FR 8      | Create a show by designer | Unit | | |
+| FR 8      | Create a show by designer | UI (selenium) | | |
 
 #### Storing measurements and date 
 
