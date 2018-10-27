@@ -1,23 +1,25 @@
 ## Tools/services used to run the application:  
 
+The following are the tools/services used to run the costume designing application:
+
 * Node.js platform
-* Express web framework 
-* EJS templating engine
+* Express web framework   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - express-handlebars  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - express-validator  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - express-session
 * MVC design pattern
-* Mongoose
-* MongoDB
-* MongoDB Atlas
-* BootStrap framework for responsive design
+* Mongoose  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - MongoDB  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - MongoDB Atlas    
 * Nodemailer
 * Passport
+* BootStrap framework for responsive design
 * Randomstring
 * Crypto
 * Connect-flash
-* Async
 * cookie-parser
-* express-handlebars
-* express-validator
-* express-session
+* EJS templating engine  
+* Async
 
 ## Directions to set up a development environment:  
 
@@ -68,7 +70,7 @@ You will be stated that server started on port 8089
 
 * Press CTRL+C to exit the application.
 
-#### Building and editing the code
+### Building and editing the code
 
 * Install Visual Studio Code.
 
@@ -80,7 +82,7 @@ RECOMMENDED:
 
 - Under VS Code menu "File" option, check "Autosave"
 
-# Application structure
+## Application structure
 
 * Controller/- logic for handling client requests
 * Images- It holds all the images in the application
