@@ -61,10 +61,19 @@ The main purpose of this document is to describe about how we are going to test 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
 | FR 1      | System accepts the login credentials to register | Unit | | |
+| FR 1      | System rejects the login credentials to register if the passwords and confirm password doesn't match | Unit | | |
+| FR 1      | System rejects the login credentials to register for invalid access code | Unit | | |
+| FR 1      | System rejects the login credentials to register if there are any empty fields submitted | Unit | | |
 | FR 2      | System accepts the login credentials of employees | Unit | | |
-| FR 3      | System accepts the login credentials of designer | Unit | | |
-| FR 4      | System authenticates the login credentials  | Unit | | |
-| FR 4      | System authenticates the login credentials  | UI | | |
+| FR 2      | System rejects the login credentials of employees for incorrect password| Unit | | |
+| FR 2      | System rejects the login credentials of employees for incorrect username| Unit | | |
+| FR 2      | System rejects the login credentials of employees if there are any empty fields submitted| Unit | | |
+| FR 3      | System accepts the login credentials of admin(designer) | Unit | | |
+| FR 3      | System rejects the login credentials of admin(designer) for incorrect username| Unit | | |
+| FR 3      | System rejects the login credentials of admin(designer) for incorrect password| Unit | | |
+| FR 3      | System rejects the login credentials of admin(designer) if there are any empty fields submitted| Unit | | |
+| FR 4      | System authenticates the login credentials of employee and admin(designer)  | Unit | | |
+| FR 4      | System authenticates the login credentials of admin(designer) and employee | UI | | |
 
 #### Sending email 
 
@@ -79,6 +88,7 @@ The main purpose of this document is to describe about how we are going to test 
 | FR 5      | Provide a list of performers on logging in | UI (selenium) | | |
 | FR 6      | Collect basic information form | UI (selenium) | | |
 | FR 6      | Collect basic information form | Unit | | |
+| FR 6      | System rejects to submit the basic information form if there are any empty fields submitted|  UI (selenium) | | |
 
 
 #### Create show
@@ -87,14 +97,17 @@ The main purpose of this document is to describe about how we are going to test 
 | ----------- | --------------------- | --------- | ------------------ | --------- |
 | FR 8      | Create a show by designer | Unit | | |
 | FR 8      | Create a show by designer | UI (selenium) | | |
-
+| FR 8      | System rejects to create a show by designer if there any empty fields submitted | UI (selenium) | | |
+  
 #### Storing measurements and date 
 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
-| FR 9      | System provides a form or page to store the measurements of a performer by an employee | Unit | | |
-| FR 9      | System provides a form or page to store the measurements of a performer by an employee | UI (selenium) | | |
+| FR 9      | System provides a form or page to store the measurements of a performer by an employee or admin| Unit | | |
+| FR 9      | System rejects to store the measurements of a performer by an employee or admin if there are any input mismatch | Unit | | |
+| FR 9      | System provides a form or page to store the measurements of a performer by an employee or admin | UI (selenium) | | |
 | FR 10     | System stores the date of measurements taken | Unit | | |
+| FR 10     | System rejects to store the date of measurements taken if there are any input mismatch | Unit | | |
 | FR 10     | System stores the date of measurements taken | UI (selenium) | | |
 | FR 13     | Provide an option to edit  measurements of a performer  | Unit | | |
 | FR 13     | Provide an option to edit  measurements of a performer  | UI (selenium) | | |
@@ -113,6 +126,8 @@ The main purpose of this document is to describe about how we are going to test 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
 | FR 17      | Provide a form or page to maintain the costumes rented | Unit | | |
+| FR 17      | System rejects to submit rental form if there are any input mismatch | Unit | | |
+| FR 17      | System rejects to submit rental form if there are any empty fields submitted | Unit | | |
 | FR 17      | Provide a form or page to maintain the costumes rented | UI (selenium) | | |
 
 #### Find option
@@ -120,8 +135,14 @@ The main purpose of this document is to describe about how we are going to test 
 | Requirement | Test Case Description | Test Type | Person Responsible | Completed |
 | ----------- | --------------------- | --------- | ------------------ | --------- |
 | FR 14      | Provide a list of performers performing on a particular day by selecting date | UI (selenium) | | |
-| FR 15      | Provide a performers details by selecting performer name | UI (selenium) | | |
-| FR 16      | Provide a list of performers by selecting show | UI (selenium) | | |
+| FR 14      | System rejects to provide list of performers performing on a particular day if there are any empty fields submitted | UI (selenium)| | |
+| FR 14      | System rejects to provide list of performers performing on a particular day if there are any input mismatch| UI (selenium)| | |
+| FR 15      | Provide list of performers details by selecting performer name | UI (selenium) | | |
+| FR 15      | System rejects to provide list of performers by selecting show if there are any empty fields submitted | UI (selenium)| | |
+| FR 15      | System rejects to provide list of performers  by selecting show if there are any input mismatch| UI (selenium)| | |
+| FR 16      | Provide a list of performers by selecting play| UI (selenium) | | |
+| FR 16      | System rejects to provide list of performers by selecting play if there are any empty fields submitted | UI (selenium)| | |
+| FR 16      | System rejects to provide list of performers by selecting play if there are any input mismatch| UI (selenium)| | |
 
 #### Sort option
 
