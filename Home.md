@@ -45,5 +45,5 @@
 ## Documentation:
 
 [Developer Documentation](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Developer-Documentation)  
-[Test Plan](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Test-Plan)
+[Test Plan](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/Test-Plan)  
 [User Documentation](https://github.com/s530479-ShivaKumar/GDP-1Group4_Section2/wiki/User-Documentation)
