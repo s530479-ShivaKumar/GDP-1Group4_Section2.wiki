@@ -86,79 +86,120 @@ To delete a performer click on delete button so that the particular performer ca
 Now you can see that the performer has been deleted.
 ![deleted](https://user-images.githubusercontent.com/31742996/49631538-02bc6580-f9b8-11e8-9eb6-20afc8314360.PNG)
 
-### Sort option:
+### Sort functionality:
+The highlighted button is for sort by last name through which the performer name are sorted by last name.
 ![sort by last name](https://user-images.githubusercontent.com/31742996/49633588-7f9f0d80-f9bf-11e8-8124-d2316b3c6adc.PNG)
+The highlighted button is for sort by first name through which the performer name are sorted by first name.
 ![sort by first name](https://user-images.githubusercontent.com/31742996/49633589-82016780-f9bf-11e8-9b9d-3443e8082e20.PNG)
 
-
-
 ### Shop pull list:
+After designer pull list is filled there is an button named generate shop pull list which is used for lab students to record their work done.Shop pull list contains basic details of performer to work in the costume shop.
+
 ![shop pull list](https://user-images.githubusercontent.com/31742996/49631656-72325500-f9b8-11e8-8c6d-6c1a022e2bad.PNG)
+
+It contains a checkbox so that they can mark the projects that are done and there are some basic details filled such as size, due date and notes is used for communication between designer and lab students.
 
 ![shop pull list date](https://user-images.githubusercontent.com/31742996/49631661-76f70900-f9b8-11e8-9e70-7b8d789e58e1.PNG)
 
+There is print fucntionality which is used to get hard copy of shop pull list while they need to pick the costumes from wardrobe.
 ![shop print](https://user-images.githubusercontent.com/31742996/49631668-7bbbbd00-f9b8-11e8-859b-80fe8968c778.PNG)
 
 ### Find options:
+
+There are total of three find functions such as find by performer name,find by play name and find by play date.
 ![find](https://user-images.githubusercontent.com/31742996/49631704-a4dc4d80-f9b8-11e8-9e2e-0255e61075b5.PNG)
+
+This is find by performer name page where we can enter the perfomer name and hit search button to get the result.
 
 ![findname](https://user-images.githubusercontent.com/31742996/49631711-ac035b80-f9b8-11e8-880b-06ac798cf641.PNG)
 
+Here are the results for find by performer name.
+
 ![findnameresults](https://user-images.githubusercontent.com/31742996/49631713-b02f7900-f9b8-11e8-80be-8a45029e3a19.PNG)
 
+This is find by play name page where we can enter the play name and hit search button to get the result.
+
 ![findbyplay](https://user-images.githubusercontent.com/31742996/49631723-b6bdf080-f9b8-11e8-9a65-1f0a10cdf313.PNG)
+
+This is find by play date page where we can enter the play date and hit search button to get the result.
 
 ![findbydate](https://user-images.githubusercontent.com/31742996/49631733-bd4c6800-f9b8-11e8-9f91-7a6c591d7833.PNG)
 
 ### Rental:
 
+Rental form is used to store the rental details of the costumes rented.You need to fill all the fields in the rental form and click submit button.
+
 ![rentalform](https://user-images.githubusercontent.com/31742996/49631772-eb31ac80-f9b8-11e8-8694-4941d0949a0f.PNG)
+
+After you submit the form you will be redirected to rental list page which contains the list of rented item details.
 
 ![rentallist](https://user-images.githubusercontent.com/31742996/49631783-f1278d80-f9b8-11e8-8fed-cc7573d75c77.PNG)
 
+There is print functionlity of the rental list is used to manually verify the rental costumes.
+
 ![rentalprin](https://user-images.githubusercontent.com/31742996/49631810-19af8780-f9b9-11e8-83db-2bca8ccded16.PNG)
+
+The highlighted button is used to delete the rental detail after the rental item is delivered.
 
 ![rentallist](https://user-images.githubusercontent.com/31742996/49633691-ee7c6680-f9bf-11e8-94ef-0c9b085ef855.PNG)
 
+The selected rental item has been deleted from the list.
 ![rentaldelete](https://user-images.githubusercontent.com/31742996/49631787-f84e9b80-f9b8-11e8-8eb9-4b22af79e799.PNG)
 
 ### Plays:
+This is the plays page for the application which contains the play details.
 
 ![play](https://user-images.githubusercontent.com/31742996/49631993-bb36d900-f9b9-11e8-9c64-1b0696b0f1b3.PNG)
 
+The other side of the card has play start date and play end date.
 ![playflip](https://user-images.githubusercontent.com/31742996/49632003-c558d780-f9b9-11e8-9028-cb3df076978c.png)
 
+The highlighted button is used to view performers who are in the play.
 ![play](https://user-images.githubusercontent.com/31742996/49632045-f3d6b280-f9b9-11e8-8168-6e51a01b80fc.PNG)
-
+The highlighted button is used to delete the play.
 ![play](https://user-images.githubusercontent.com/31742996/49632099-24b6e780-f9ba-11e8-93ae-8d963908e6c9.PNG)
 
 ### Send access code:
+For a new lab student to register for the website the designer needs to send access code to register.Enter the email address of the new employee and then hit submit button.
 ![access](https://user-images.githubusercontent.com/31742996/49632137-41ebb600-f9ba-11e8-9f98-a513d599b34a.PNG)
 
 ### Register:
-![registerwrong](https://user-images.githubusercontent.com/31742996/49632159-5a5bd080-f9ba-11e8-9937-8d5af9eed53c.PNG)
-
+This is the registration page which has access code field to enter. After all the fields are filled you need to hit submit to regiter.
 ![register](https://user-images.githubusercontent.com/31742996/49632164-6051b180-f9ba-11e8-80e5-15a1a022173c.PNG)
 
+You will be notified if the password doesnot match or if you enter wrong access code.
+
+![registerwrong](https://user-images.githubusercontent.com/31742996/49632159-5a5bd080-f9ba-11e8-9937-8d5af9eed53c.PNG)
+
+
 ### Lab student:
+Now we are going to login with new credetials which we have have registered in the previous step.
 ![lablogin](https://user-images.githubusercontent.com/31742996/49632202-7e1f1680-f9ba-11e8-976a-1350832d5d97.PNG)
 
+This is the designer pull list for lab student access levels where send access code,send basic information fields are not included.
+View basic information form and delete performer is not available for this access level.
 ![labdpp](https://user-images.githubusercontent.com/31742996/49632208-82e3ca80-f9ba-11e8-9bc9-42512b4a153f.PNG)
 
+Lab students can take the measurements only once after which they cannot edit them.You can see the update button is disabled for this level in the below picture.
 ![labmeasuremnts](https://user-images.githubusercontent.com/31742996/49632213-86775180-f9ba-11e8-9a4a-9166a7d7aa8a.PNG)
 
+There is add play and delete play functionality for the lab student account.
 ![labplays](https://user-images.githubusercontent.com/31742996/49632230-92631380-f9ba-11e8-8417-1e6bfd73ec64.PNG)
 
 ### Manager:
+The wardrobe manager has an access to send basic information form and view basic information from.The remaining access permissions are similar to lab students account.
 ![managerdp](https://user-images.githubusercontent.com/31742996/49632373-1ddca480-f9bb-11e8-94f8-6cbaf8080de1.PNG)
 
 ### Logout:
+After you logout from the application you will be notified that you are logged out.
 ![logout](https://user-images.githubusercontent.com/31742996/49632425-45cc0800-f9bb-11e8-838d-80f356b8be0f.PNG)
 
 ### Forgot Username:
+By our email address you could know your username for the costume account.
 ![forgotusername](https://user-images.githubusercontent.com/31742996/49632484-862b8600-f9bb-11e8-8478-7487c3222396.PNG)
 
 ### Forgot password:
+You will get a reset link if you forgot your password where you need to enter a new password.
 ![forgotpassword](https://user-images.githubusercontent.com/31742996/49632489-8a57a380-f9bb-11e8-982e-c8e84d7f18ad.PNG)
 
 
