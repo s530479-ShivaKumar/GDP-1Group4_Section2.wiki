@@ -1,55 +1,89 @@
+Costume Design management has three access levels such as designer,lab students and wardrobe manager. In this document you can see the workflow of the project with screenshots for each functionality.
+
+## Designer level view functionalities:
 ###  Designer login:
+This is the login page for the web application which authenticates unique credentials for the designer.
+
 ![designer login](https://user-images.githubusercontent.com/31742996/49630596-83796280-f9b4-11e8-8ce0-c6ab6a61716d.PNG)
 
-### Add play by designer:
+### Create show/play:
+The first thing designer does is to create play so that performers can select for that particular play in the basic information form. To create play you need to go to plays page and click on add play to create new one.
 
 ![plays before add](https://user-images.githubusercontent.com/31742996/49631949-8e82c180-f9b9-11e8-8953-710a6b50af35.PNG)
 
+Now fill out the details and submit so that play could be added.
+
 ![add play 3](https://user-images.githubusercontent.com/31742996/49630677-cc311b80-f9b4-11e8-8b91-c4f0630effe9.PNG)
 
-### Send basic information form:
+### Basic information form:
+
+Designer sends basic information form to performers so that they can fill the details and submit it. Enter the email address of the performer and click on submit.
+
 ![send basic info 1](https://user-images.githubusercontent.com/31742996/49630713-f387e880-f9b4-11e8-83e6-ee604eacce65.PNG)
+
+After sending the basic information form you will get a feedback message as email sent.
 
 ![sent basic info](https://user-images.githubusercontent.com/31742996/49630726-0b5f6c80-f9b5-11e8-80c6-0bc47b322f4f.PNG)
 
+### Collect details of performer:
+Perfomer gets an email to fill the basic information page. Click on the link to redirect to the form page.
 ![show mail](https://user-images.githubusercontent.com/31742996/49630750-20d49680-f9b5-11e8-9c4f-5df71f9fc497.PNG)
 
-### Collect details of performer:
-![basic info](https://user-images.githubusercontent.com/31742996/49630824-66915f00-f9b5-11e8-9093-abaaad370270.PNG)
+You can fill out the details in the basic information page.The play name which the designer has created has added to the dropdown so that now the performer can select that play.
+
+![screenshot 168](https://user-images.githubusercontent.com/31742996/49656764-bdbe2080-fa03-11e8-8feb-816cac1b56dc.png)
+
+![basic info](https://user-images.githubusercontent.com/31742996/49656106-155b8c80-fa02-11e8-9583-0f3cc0445b78.PNG)
 
 ![basic info 1](https://user-images.githubusercontent.com/31742996/49630863-845ec400-f9b5-11e8-8499-836028299af0.PNG)
 
+Click submit button so that details can be submitted to the designer.
 ![basic info 2](https://user-images.githubusercontent.com/31742996/49630867-87f24b00-f9b5-11e8-9c8d-709940a597f0.PNG)
 
 ### Designer pull list:
 
+After the performer submits the basic information page that details will be displayed in the designer pull list.Designer pull list contains details like peformer name, play name , character name, clothing details and measurements.
 ![designer pp](https://user-images.githubusercontent.com/31742996/49630897-afe1ae80-f9b5-11e8-8bc4-3e3feba3e464.PNG)
 
-### cloth and color:
+### clothing item:
+When you click on the click here button under clothing item you will get a separate window for clothing items which are classified based on type of clothing item and each has respective color dropdown beside. After selecting value in the dropdown click submit to save the clothing details.
+
 ![cloth and color](https://user-images.githubusercontent.com/31742996/49630929-ca1b8c80-f9b5-11e8-937e-f6949cbd0f06.PNG)
+
+There is multiple clothing item selection in our applicaton.For this you need to choose another clothing item and click submit to save the details.
 
 ![cloth and color 2](https://user-images.githubusercontent.com/31742996/49630933-cc7de680-f9b5-11e8-9b1a-352cae0778f7.PNG)
 
 ### Measurements:
+This is the important functionality of the project. When you click on click here button under measurements you will get a pop up window in which measurements are classified into upper,lower and other through which it could be easy while taking measurments.
 ![measurements tab](https://user-images.githubusercontent.com/31742996/49630996-f931fe00-f9b5-11e8-90d1-9be8d5b8b57d.PNG)
-  
+ 
+When the designer takes the measurements she can enter the values in the respective field and click on submit button to save the values,
 ![store measurements](https://user-images.githubusercontent.com/31742996/49631004-00590c00-f9b6-11e8-91b8-4cb86b021957.PNG)  
+
+### Edit measurements:
+You can see that there is update button in the measurements tab,this update would appear when they are editing the measurements.The date of the measurements taken field will be automatically updated whenever they submit the measurements.
 
 ![date and edit measurements](https://user-images.githubusercontent.com/31742996/49631006-04852980-f9b6-11e8-8c0a-6fe5eb1f33c6.PNG)  
 
 ### Assign Employee:
+when you click on select employee button you will get this window and then you need to select one employee so that you can assign an employee for each performer.By doing so designer can keep track of the project deadlines.
 ![assign employee](https://user-images.githubusercontent.com/31742996/49633208-1d91d880-f9be-11e8-8092-a7a3ce97d2c9.PNG)
 
+After the employee is assigned the value will be displayed as following.
 ![assigned employee](https://user-images.githubusercontent.com/31742996/49633213-208cc900-f9be-11e8-8302-c6ba10a784d5.PNG)
 
 
 ### View performer:
+By clicking the highlighted button designer can view the basic information form details and work on the project.
+
 ![assigned employee](https://user-images.githubusercontent.com/31742996/49633303-82e5c980-f9be-11e8-83ae-4794ef95cc87.PNG)
 
 
 ### Delete Performer:
+To delete a performer click on delete button so that the particular performer can be deleted. If you want to delete the performer click ok button or else click cancel button.
 ![delete performer](https://user-images.githubusercontent.com/31742996/49631531-fe904800-f9b7-11e8-8323-5d6e00f32353.PNG) 
-
+Now you can see that the performer has been deleted.
 ![deleted](https://user-images.githubusercontent.com/31742996/49631538-02bc6580-f9b8-11e8-9eb6-20afc8314360.PNG)
 
 ### Sort option:
