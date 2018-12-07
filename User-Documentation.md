@@ -38,12 +38,14 @@
 ![date and edit measurements](https://user-images.githubusercontent.com/31742996/49631006-04852980-f9b6-11e8-8c0a-6fe5eb1f33c6.PNG)  
 
 ### Assign Employee:
-![assign employee](https://user-images.githubusercontent.com/31742996/49631079-457d3e00-f9b6-11e8-9550-4011e862fc6e.PNG)
+![assign employee](https://user-images.githubusercontent.com/31742996/49633208-1d91d880-f9be-11e8-8092-a7a3ce97d2c9.PNG)
 
-![assigned employee](https://user-images.githubusercontent.com/31742996/49631086-4910c500-f9b6-11e8-8c99-5311f1b00188.PNG)
+![assigned employee](https://user-images.githubusercontent.com/31742996/49633213-208cc900-f9be-11e8-8302-c6ba10a784d5.PNG)
+
 
 ### View performer:
-![assigned employee](https://user-images.githubusercontent.com/31742996/49631192-b3296a00-f9b6-11e8-87e7-002546213c2c.PNG)
+![assigned employee](https://user-images.githubusercontent.com/31742996/49633303-82e5c980-f9be-11e8-83ae-4794ef95cc87.PNG)
+
 
 ### Delete Performer:
 ![delete performer](https://user-images.githubusercontent.com/31742996/49631531-fe904800-f9b7-11e8-8323-5d6e00f32353.PNG) 
@@ -51,9 +53,10 @@
 ![deleted](https://user-images.githubusercontent.com/31742996/49631538-02bc6580-f9b8-11e8-9eb6-20afc8314360.PNG)
 
 ### Sort option:
-![sort by first name](https://user-images.githubusercontent.com/31742996/49631616-4a42f180-f9b8-11e8-8ebd-6408c7c8c1af.PNG)
+![sort by last name](https://user-images.githubusercontent.com/31742996/49633588-7f9f0d80-f9bf-11e8-8124-d2316b3c6adc.PNG)
+![sort by first name](https://user-images.githubusercontent.com/31742996/49633589-82016780-f9bf-11e8-9b9d-3443e8082e20.PNG)
 
-![sort by last name](https://user-images.githubusercontent.com/31742996/49631617-4d3de200-f9b8-11e8-94b9-8385bbf0109e.PNG)
+
 
 ### Shop pull list:
 ![shop pull list](https://user-images.githubusercontent.com/31742996/49631656-72325500-f9b8-11e8-8c6d-6c1a022e2bad.PNG)
@@ -80,6 +83,8 @@
 ![rentallist](https://user-images.githubusercontent.com/31742996/49631783-f1278d80-f9b8-11e8-8fed-cc7573d75c77.PNG)
 
 ![rentalprin](https://user-images.githubusercontent.com/31742996/49631810-19af8780-f9b9-11e8-83db-2bca8ccded16.PNG)
+
+![rentallist](https://user-images.githubusercontent.com/31742996/49633691-ee7c6680-f9bf-11e8-94ef-0c9b085ef855.PNG)
 
 ![rentaldelete](https://user-images.githubusercontent.com/31742996/49631787-f84e9b80-f9b8-11e8-8eb9-4b22af79e799.PNG)
 
