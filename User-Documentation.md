@@ -4,7 +4,8 @@ Costume Design management has three access levels such as designer,lab students 
 ###  Designer login:
 * This is the login page for the web application which authenticates unique credentials for the designer.
 
-![designer login](https://user-images.githubusercontent.com/31742996/49630596-83796280-f9b4-11e8-8ce0-c6ab6a61716d.PNG)
+![Designer Login](https://user-images.githubusercontent.com/31738370/49681276-8b90db00-fa64-11e8-84ef-688ded56ea2c.png)
+
 
 ### Create show/play:
 * The first thing designer does is to create play so that performers can select for that particular play in the basic information form. 
