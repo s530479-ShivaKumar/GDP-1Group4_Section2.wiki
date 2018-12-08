@@ -4,7 +4,8 @@
 3. Need to have git repository link of the project deploying.
 
 * Add Procfile which contains commmand to run the app (web: node main.js).
-* Add  required scripts in package.json (start : node main.js).
+* Add required scripts in package.json (start : node main.js).
+* Add node engines (engines : {node : 10.x }).
 
 ### What steps must a developer take to deploy your code to production?
  1. Download and install heroku CLI in  your local system.
